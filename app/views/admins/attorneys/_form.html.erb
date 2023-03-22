@@ -1,0 +1,57 @@
+<%= simple_form_for [:admins, @attorney], :html => { :class => 'form-horizontal' } do |f| %>
+	<%= f.error_notification %>
+	<div class="form-body">
+		<div class="form-group row">
+			<div class="col-md-6 text-start">
+				<%= image_tag @attorney.image_url(:thumb) if @attorney.image %>
+			</div>
+		</div>
+		<div class="form-group">
+			<label class="control-label">Image Original URL:</label>
+			<span>
+				<%= @attorney.image_url if @attorney.image %>
+			</span>
+		</div>
+		<%= f.input :image, as: :file, label: 'Image Photo' %>
+		<%= f.input :name %>
+		<%= f.input :title %>
+		<%= f.input :email %>
+		<%= f.input :phone %>
+		<%= f.input :location, as: :select, collection: [['Jakarta', 'Jakarta'], ['Bali', 'Bali'], ['Singapore', 'Singapore']], label_method: :second, value_method: :first %>
+		<%= f.input :gender, as: :select, collection: [[0, 'Female'], [1, 'Male']], label_method: :second, value_method: :first %>
+		<%= f.input :educations %>
+		<textarea id="attorney_profile" name="attorney[profile]" class="col-md-12">
+			<%= @attorney.profile %>
+		</textarea>
+		<%= f.input :linkedin %>
+		<%= f.association :services,
+									 as: :check_boxes,
+									 label_method: :name,
+									 value_method: :id,
+									 label: 'Practise Areas' %>
+		<%= f.association :industries,
+									 as: :check_boxes,
+									 label_method: :name,
+									 value_method: :id,
+									 label: 'Industry Speciality' %>
+		<div class="form-actions">
+			<div class="row">
+				<div class="offset-md-3 col-md-9">
+					<%= f.button :submit, :class => 'btn btn-primary' %>
+					<% unless @attorney.new_record? %>
+					<%= link_to "Cancel", admins_attorney_path(@attorney), :class => 'btn' %>
+					<% else %>
+					<%= link_to "Cancel", admins_attorneys_path, :class => 'btn' %>
+					<% end %>
+				</div>
+			</div>
+		</div>
+	</div>
+<% end %>
+
+<%= content_for :tail do %>
+	<script src="https://cdn.ckeditor.com/4.14.0/standard-all/ckeditor.js"></script>
+	<script>
+		CKEDITOR.replace('attorney_profile');
+	</script>
+<% end %>

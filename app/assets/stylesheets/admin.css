@@ -1,0 +1,55 @@
+/*
+ * This is a manifest file that'll automatically include all the stylesheets available in this directory
+ * and any sub-directories. You're free to add application-wide styles to this file and they'll appear at
+ * the top of the compiled file, but it's generally better to create a new file per style scope.
+ *= require_self
+ *= require simple-line-icons.min.css
+ *= require font-awesome.min.css
+ *= require material-icon.css
+ *= require bootstrap4.min.css
+ *= require material.min.css
+ *= require material_style.css
+ *= require theme_style.css
+ *= require plugins.min.css
+ *= require style2.css
+ *= require responsive3.css
+ *= require theme-color.css
+ *= require bootstrap-material-datetimepicker.css
+*/
+
+.error_notification, .help-block.has-error {
+	color: red;
+}
+.help-block.has-error {
+	font-size: 12px;
+}
+ul.pagination > li > a {
+	padding: 10px;
+}
+.form-body > .form-group > .control-label {
+	font-weight: bold;
+}
+.alert > .close {
+	margin-top: 8px;
+}
+.article-1 {
+	color: #4680ff;
+}
+.article-2 {
+	color: #4bd396;
+}
+.article-3 {
+	color: #f9c851;
+}
+.article-publish {
+	color: #4680ff;
+}
+.article-draft {
+	color: #f5707a;
+}
+.article-featured-yes {
+	color: #4680ff;
+}
+.article-featured-no {
+	color: #f5707a;
+}

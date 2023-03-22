@@ -1,0 +1,28 @@
+<p><small><%= "Display total #{@events.count} events" %></small></p>
+
+<table class="table display product-overview mb-30">
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Title</th>
+      <th>Headline</th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <% for event in @events %>
+      <tr>
+				<td><%= event.id %></td>
+				<td><%= link_to event.title, admins_event_path(event) %></td>
+				<td><%= event.headline %></td>
+        <td class="actions">
+					<%= link_to admins_event_path(event), "data-toggle" => "tooltip", :title => "Edit" do %>
+						<i class="fa fa-pencil"></i>
+					<% end %>
+        </td>
+      </tr>
+    <% end %>
+  </tbody>
+</table>
+
+<%= paginate @events, theme: "default" %>

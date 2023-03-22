@@ -1,0 +1,50 @@
+<div class="in_custom_1485416700422">
+	<div class="container">
+		<div class="in_row wpb_row in_row-fluid">
+			<div class="wpb_column in_column_container in_col-sm-12">
+				<div class="in_column-inner in_custom_1489403199483">
+					<div class="wpb_wrapper">
+						<div class="in_row">
+							<div class="in_col-sm-12 custom_team module_team">
+								<h2 class="module-team_title">Meet Our Team</h2>
+								<a class="view_all_link shortcode_button btn_normal btn_type1" href="/attorneys" title="View All">View All</a>
+								<p class="margin_p">
+									<span>
+									Members of Guido Hidayanto & Partners have extensive experience and diverse background across various and developing industries. Guido Hidayanto & Partners offers our clients fresh insights and breakthrough solutions.
+									</span>
+								</p>
+								<div class="shortcode_team">
+									<div class="items3">
+										<ul class="item_list">
+											<% @attorneys.take(5).each do |a| %>
+											<li class="item-team-member car-accident dispute-resolution personal-injury">
+												<div class="item_wrapper">
+													<div class="item">
+														<div class="team_img featured_img">
+															<a href="#">
+																<img src="<%= a.image_url %>" alt="Bonie Guido" />
+															</a>
+														</div>
+														<div class="team_cover"></div>
+														<div class="team-infobox">
+															<div class="team_title">
+																<h4><a href="<%= attorney_path(a) %>"><%= a.name %></a></h4><br/>
+																<span class="team-positions"><span><%= a.title %></span></span>
+															</div>
+														</div>
+													</div>
+												</div>
+											</li>
+											<% end %>
+										</ul>
+										<div class="clear"></div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>

@@ -1,0 +1,130 @@
+/*
+	* This is a manifest file that'll automatically include all the stylesheets available in this directory
+	* and any sub-directories. You're free to add application-wide styles to this file and they'll appear at
+	* the top of the compiled file, but it's generally better to create a new file per style scope.
+	*
+ *= require bootstrap.min.css
+ *= require meanmenu.min.css
+ *= require magnific-popup.min.css
+ *= require owl.carousel.min.css
+ *= require owl.theme.default.min.css
+ *= require animate.min.css
+ *= require aos.css
+ *= require remixicon.css
+ *= require flaticon.css
+ *= require style.css
+ *= require responsive.css
+ *= require_self
+*/
+
+.alert {
+	border-radius: unset;
+  margin-bottom: 0;
+  padding: 10px 40px;
+}
+.alert-danger {
+	color: #ffffff;
+	background-color: var(--redColor);
+	border-color: var(--redColor);
+}
+.alert-success {
+	color: #fff;
+	background-color: #013D79;
+	border-color: #013D79;
+}
+.alert-dismissible .btn-close {
+	padding: 0.7rem 1rem;
+	color: #fff;
+	background: none;
+	opacity: 1;
+}
+
+/* responsive */
+@media only screen and (max-width: 767px) {
+	.banner-bg {
+			padding-top: 270px;
+	}
+	.copyright-area .copyright-list {
+		margin: 10px 0 0;
+	}
+	.newsletter-area .section-title {
+		margin-bottom: 0;
+	}
+	.team-card .content {
+		bottom: 10px;
+	}
+	.inner-banner .inner-title {
+		padding-top: 140px !important;
+    padding-bottom: 30px !important;
+	}
+	.footer-menu > li:not(:last-child):after {
+		margin-left: 8px;
+	}
+	.mobile-nav {
+		right: 40px;
+	}
+	.blog-item {
+		margin-bottom: 10px;
+	}
+	.blog-page-area .blog-item a img {
+		height: auto !important;
+	}
+	.search-widget {
+		padding-bottom: 20px;
+	}
+	.side-bar-widget {
+		padding: 20px;
+	}
+	.side-bar-categories {
+		white-space: nowrap;
+    overflow-x: auto;
+	}
+	.side-bar-categories > ul {
+		display: -webkit-box;
+	}
+	.side-bar-widget .side-bar-categories ul li a i {
+		margin-left: 7px;
+	}
+	.user-all-form .contact-form {
+		-webkit-box-shadow: none;
+		box-shadow: none;
+	}
+	.subscribe-area {
+    background-position: center center;
+    background-size: contain;
+	}
+}
+
+@media only screen and (max-width: 991px) {
+	.navbar-area {
+			position: absolute;
+			left: 0;
+			right: 0;
+			z-index: 3;
+			padding: 10px 0;
+	}
+	.navbar-area.light {
+			background-color: #000;
+	}
+	.mobile-responsive-nav .mean-container a.meanmenu-reveal {
+			width: 25px;
+			padding-top: 20px;
+			color: var(--greenColor);
+	}
+	.mobile-responsive-nav .mean-container a.meanmenu-reveal span {
+		background: var(--greenColor);
+	}
+	.newsletter-area .section-title h1 {
+		font-size: 2em;
+	}
+	.spacer.pt-100 {
+		padding-top: 80px;
+	}
+	.mobile-responsive-nav .mobile-responsive-menu.mean-container .navbar-nav {
+		max-height: none;
+	}
+}
+
+.mobile-nav {
+	margin-top: 15px;
+}

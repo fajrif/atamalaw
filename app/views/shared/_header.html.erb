@@ -1,0 +1,18 @@
+<!-- Start Navbar Area -->
+<div class="navbar-area">
+		<div class="mobile-responsive-nav">
+				<div class="container">
+						<div class="mobile-responsive-menu">
+								<div class="logo">
+									<%= link_to root_path do %>
+										<%= image_tag('logo2.png', :style => "width:100px;") %>
+									<% end %>
+								</div>
+						</div>
+				</div>
+		</div>
+		<%= render "shared/menu" %>
+</div>
+<!-- End Navbar Area -->
+
+<%= render "shared/search_modal" %>

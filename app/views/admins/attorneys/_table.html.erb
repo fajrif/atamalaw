@@ -1,0 +1,34 @@
+<p><small><%= "Display total #{@attorneys.count} attorneys" %></small></p>
+
+<table class="table display product-overview mb-30">
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Image</th>
+      <th>Name</th>
+      <th>Title</th>
+      <th>Email</th>
+      <th>Location</th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <% for attorney in @attorneys %>
+      <tr>
+				<td><%= attorney.id %></td>
+				<td><%= image_tag attorney.image_url(:thumb) if attorney.image %></td>
+				<td><%= link_to attorney.name, admins_attorney_path(attorney) %></td>
+				<td><%= attorney.title %></td>
+				<td><%= attorney.email %></td>
+				<td><%= attorney.location %></td>
+        <td class="actions">
+					<%= link_to admins_attorney_path(attorney), "data-toggle" => "tooltip", :title => "Edit" do %>
+						<i class="fa fa-pencil"></i>
+					<% end %>
+        </td>
+      </tr>
+    <% end %>
+  </tbody>
+</table>
+
+<%= paginate @attorneys, theme: "default" %>

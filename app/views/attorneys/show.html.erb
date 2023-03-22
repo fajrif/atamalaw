@@ -1,0 +1,56 @@
+<div class="inner-banner inner-bg7 attorney">
+	<div class="container">
+		<div class="row align-items-center">
+			<div class="col-md-8 col-12 inner-title">
+				<h3><%= @attorney.name %></h3>
+				<h4><%= @attorney.title %></h4>
+				<p style="margin-bottom:5px;">Email: <%= link_to @attorney.email, "mailto:#{@attorney.email}" %></p>
+				<p style="margin-bottom:10px;">Location: <%= @attorney.location %></p>
+			</div>
+			<div class="col-md-4 col-12 attorney-img text-center text-md-end text-lg-center">
+				<% unless @attorney.image_url.blank? %>
+					<%= image_tag(@attorney.image_url(:thumb)) %>
+				<% else %>
+					<%= image_tag("user.png") %>
+				<% end %>
+			</div>
+		</div>
+	</div>
+</div>
+<!-- About Area -->
+<div class="about-area ptb-70">
+		<div class="container">
+				<div class="row align-items-center">
+						<div class="col-lg-12 col-12">
+								<div class="about-content">
+										<div class="section-title">
+												<h3>OVERVIEW</h3>
+												<div class="text-md-start">
+													<% unless @attorney.profile.blank? or @attorney.profile.include?("Updated") %>
+														<%= raw @attorney.profile %>
+													<% else %>
+														Name: <%= @attorney.name %><br/>
+														Position: <%= @attorney.title %><br/>
+														Education: <%= @attorney.educations %>
+													<% end %>
+												</div>
+										</div>
+								</div>
+								<div>
+								<% if @attorney.industries.size > 0 %>
+									<p class="focus"><strong>Industries:</strong> <%= raw(@attorney.industries.map{ |i| raw(link_to(i.name, industry_path(i))) }.join(' / ')) %></p>
+								<% end %>
+								<% if @attorney.services.size > 0 %>
+									<p class="focus"><strong>Practice Areas:</strong> <%= raw(@attorney.services.map{ |s| raw(link_to(s.name, service_path(s))) }.join(' / ')) %></p>
+								<% end %>
+								</div>
+						</div>
+				</div>
+		</div>
+</div>
+<!-- About Area End -->
+<style>
+	.focus a:hover {
+		color: var(--redColor);
+	}
+</style>

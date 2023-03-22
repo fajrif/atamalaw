@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+	<meta name="google-site-verification" content="rbwV5kVF2NABfb5k_NWjgA-zi5XQWdpjfyLVmadZrxo" />
+	<title><%= @meta_title.nil? ? configatron.site_title : @meta_title %></title>
+	<meta name="title" content="<%= @meta_title.nil? ? configatron.site_title : @meta_title %>">
+	<meta name="description" content="<%= @meta_desc.nil? ? configatron.site_description : truncate_paragraph(@meta_desc,160) %>">
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=Edge">
+
+	<!-- Open Graph / Facebook -->
+	<meta property="og:type" content="website">
+	<meta property="og:url" content="<%= request.original_url %>">
+	<meta property="og:title" content="<%= @meta_title.nil? ? configatron.site_title : @meta_title %>">
+	<meta property="og:description" content="<%= @meta_desc.nil? ? configatron.site_description : truncate_paragraph(@meta_desc,160) %>">
+	<meta property="og:image" content="<%= configatron.image_url %>">
+
+	<!-- Twitter -->
+	<meta property="twitter:card" content="summary_large_image">
+	<meta property="twitter:url" content="<%= request.original_url %>">
+	<meta property="twitter:title" content="<%= @meta_title.nil? ? configatron.site_title : @meta_title %>">
+	<meta property="twitter:description" content="<%= @meta_desc.nil? ? configatron.site_description : truncate_paragraph(@meta_desc,160) %>">
+	<meta property="twitter:image" content="<%= configatron.image_url %>">
+
+	<!-- Favicon icon -->
+	<link rel="apple-touch-icon-precomposed" href="<%= image_path 'favicon.png' %>" />
+	<link rel="icon" href="<%= image_path 'favicon.png' %>" sizes="32x32" />
+	<link rel="icon" href="<%= image_path 'favicon.png' %>" sizes="192x192" />
+	<!-- Fonts -->
+	<link rel='stylesheet' href="<%= asset_path 'font-awesome.min.css' %>" type='text/css' media='all' />
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+	<!-- Main style -->
+	<%= stylesheet_link_tag :application %>
+	<%= favicon_link_tag asset_path("favicon.png") %>
+	<%= csrf_meta_tag %>
+	<%= csp_meta_tag %>
+	<!-- Global site tag (gtag.js) - Google Analytics -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=UA-168398842-1"></script>
+	<script>
+		window.dataLayer = window.dataLayer || [];
+		function gtag(){dataLayer.push(arguments);}
+		gtag('js', new Date());
+		gtag('config', 'UA-168398842-1');
+	</script>
+</head>
+<body>
+	<div id="forFlashMessage">
+		<%= flash_message %>
+	</div>
+	<%= render "shared/header" %>
+	<%= yield %>
+	<%= render "shared/footer" %>
+
+	<%= javascript_include_tag 'application', 'data-turbolinks-track': 'reload' %>
+	<%= yield :tail %>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+	<title><%= content_for?(:title) ? "#{configatron.site_name} - #{yield(:title)}" : configatron.site_name %></title>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+	<meta http-equiv="X-UA-Compatible" content="IE=Edge">
+	<!-- Favicon icon -->
+	<link rel="apple-touch-icon-precomposed" href="<%= image_url 'favicon.png' %>" />
+	<link rel="icon" href="<%= image_url 'favicon.png' %>" sizes="32x32" />
+	<link rel="icon" href="<%= image_url 'favicon.png' %>" sizes="192x192" />
+	<!-- Fonts -->
+	<link rel='stylesheet' href="<%= asset_url 'font-awesome.min.css' %>" type='text/css' media='all' />
+	<link href="https://fonts.googleapis.com/css?family=Lato" rel="stylesheet">
+	<!-- Main style -->
+	<%= stylesheet_link_tag :application %>
+	<%= favicon_link_tag asset_path("favicon.png") %>
+	<%= csrf_meta_tag %>
+	<%= csp_meta_tag %>
+</head>
+<body class="home page-template-default page in_responsive" data-theme-color="#c24747">
+	<%= yield %>
+	<%= javascript_include_tag 'application' %>
+</body>
+</html>

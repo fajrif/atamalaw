@@ -1,0 +1,5 @@
+<% if page.current? %>
+	<%= content_tag :span, page, data: { remote: remote }, rel: page.rel, class: "page-numbers current" %>
+<% else %>
+	<%= link_to page, url, remote: remote, rel: page.rel, class: "page-numbers" %>
+<% end %>

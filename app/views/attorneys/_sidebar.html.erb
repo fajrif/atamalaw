@@ -1,0 +1,16 @@
+<div class="sidebar-container span3">
+	<aside class='sidebar'>
+		<div class="widget gt3_widget widget_nav_menu">
+			<h3 class="widget-title"><%= @category %></h3>
+			<div class="menu-team-items-menu-container">
+				<ul class="menu">
+					<% @attorneys.each do |a| %>
+						<li class="menu-item menu-item-type-post_type menu-item-object-team <%= 'current-menu-item' if request.path.include?(a.friendly_id) %>">
+						<%= link_to a.name, attorney_path(a) %>
+					</li>
+					<% end %>
+				</ul>
+			</div>
+		</div>
+	</aside>
+</div>

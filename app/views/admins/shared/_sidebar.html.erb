@@ -1,0 +1,40 @@
+<!-- start sidebar menu -->
+<div class="sidebar-container">
+	<div class="sidemenu-container navbar-collapse collapse fixed-menu">
+		<div id="remove-scroll" class="left-sidemenu">
+			<ul class="sidemenu page-header-fixed slimscroll-style" data-keep-expanded="false" data-auto-scroll="true" data-slide-speed="200" style="padding-top:20px">
+				<li class="sidebar-toggler-wrapper hide">
+					<div class="sidebar-toggler">
+						<span></span>
+					</div>
+				</li>
+				<li class="nav-item">
+					<a href="<%= admins_root_path %>" class="nav-link nav-toggle">
+						<i class="material-icons">dashboard</i>
+						<span class="title">Dashboard</span>
+					</a>
+				</li>
+				<li class="nav-item <%= 'active open' if is_manage_data_page? %>">
+					<a href="#" class="nav-link nav-toggle"> <i class="material-icons">widgets</i>
+						<span class="title">Manage Data</span> <span class="arrow"></span>
+					</a>
+					<ul class="sub-menu">
+						<li class="nav-item">
+							<a href="<%= admins_attorneys_path %>" class="nav-link"> <span class="title">Attorneys</span> </a>
+						</li>
+						<li class="nav-item">
+							<a href="<%= admins_events_path %>" class="nav-link"> <span class="title">News & Publications</span> </a>
+						</li>
+						<li class="nav-item">
+							<a href="<%= admins_industries_path %>" class="nav-link"> <span class="title">Industries</span> </a>
+						</li>
+						<li class="nav-item">
+							<a href="<%= admins_services_path %>" class="nav-link"> <span class="title">Services</span> </a>
+						</li>
+					</ul>
+				</li>
+			</ul>
+		</div>
+	</div>
+</div>
+<!-- end sidebar menu -->

@@ -1,0 +1,99 @@
+<div class="form-horizontal">
+	<div class="form-body">
+		<div class="form-group row">
+			<label class="control-label col-md-3">ID</label>
+			<div class="col-md-5">
+				<%= @attorney.id %>
+			</div>
+		</div>
+		<div class="form-group row">
+			<label class="control-label col-md-3">Image Original</label>
+			<div class="col-md-5">
+				<%= @attorney.image_url if @attorney.image %>
+			</div>
+		</div>
+		<div class="form-group row">
+			<label class="control-label col-md-3">Photo</label>
+			<div class="col-md-5">
+				<%= image_tag @attorney.image_url(:thumb) if @attorney.image %>
+			</div>
+		</div>
+		<div class="form-group row">
+			<label class="control-label col-md-3">Name</label>
+			<div class="col-md-5">
+				<%= @attorney.name %>
+			</div>
+		</div>
+		<div class="form-group row">
+			<label class="control-label col-md-3">Title</label>
+			<div class="col-md-5">
+				<%= @attorney.title %>
+			</div>
+		</div>
+		<div class="form-group row">
+			<label class="control-label col-md-3">Email</label>
+			<div class="col-md-5">
+				<%= @attorney.email %>
+			</div>
+		</div>
+		<div class="form-group row">
+			<label class="control-label col-md-3">Phone</label>
+			<div class="col-md-5">
+				<%= @attorney.phone %>
+			</div>
+		</div>
+		<div class="form-group row">
+			<label class="control-label col-md-3">Location</label>
+			<div class="col-md-5">
+				<%= @attorney.location %>
+			</div>
+		</div>
+		<div class="form-group row">
+			<label class="control-label col-md-3">Gender</label>
+			<div class="col-md-5">
+				<%= @attorney.gender_label %>
+			</div>
+		</div>
+		<div class="form-group row">
+			<label class="control-label col-md-3">Education</label>
+			<div class="col-md-5">
+				<%= @attorney.educations %>
+			</div>
+		</div>
+		<div class="form-group row">
+			<label class="control-label col-md-3">Profile</label>
+			<div class="col-md-5">
+				<%= raw truncate_paragraph(@attorney.profile, 150) %><br/>
+				<%= link_to "View Attorney Page", attorney_path(@attorney), :target => :blank %>
+			</div>
+		</div>
+		<div class="form-group row">
+			<label class="control-label col-md-3">Linkedin</label>
+			<div class="col-md-5">
+				<%= link_to "See Linkedin", @attorney.linkedin, :target => :blank %>
+			</div>
+		</div>
+		<div class="form-group row">
+			<label class="control-label col-md-3">Practise Areas</label>
+			<div class="col-md-5">
+				<%= @attorney.services.map(&:name) %>
+			</div>
+		</div>
+		<div class="form-group row">
+			<label class="control-label col-md-3">Industry Specialities</label>
+			<div class="col-md-5">
+				<%= @attorney.industries.map(&:name) %>
+			</div>
+		</div>
+		<div class="form-actions">
+			<div class="row">
+				<div class="offset-md-3 col-md-9">
+					<%= link_to 'Edit', edit_admins_attorney_path(@attorney), :class => 'btn btn-warning' %>
+					<%= link_to 'Destroy', admins_attorney_path(@attorney), :confirm => 'Are you sure?', :method => :delete, :class => 'btn btn-danger' %>
+					<%= link_to 'View All', admins_attorneys_path, :class => 'btn' %>
+					<%= link_to 'Edit Photo', edit_photo_admins_attorney_path(@attorney), :class => 'btn btn-primary' %>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
