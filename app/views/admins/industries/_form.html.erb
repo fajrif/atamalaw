@@ -4,7 +4,7 @@
 		<div class="form-group row">
 			<label class="control-label col-md-3"></label>
 			<div class="col-md-5">
-				<%= image_tag @industry.image_url(:thumb) if @industry.image %>
+				<%= image_tag @industry.image_url(:thumb) unless @industry.image_url.nil? %>
 			</div>
 		</div>
 		<%= f.input :image, as: :file %>

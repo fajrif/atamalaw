@@ -8,8 +8,8 @@
 
 configatron.site_title = "Atama Law"
 configatron.site_description = "Atama Law is a leading full-service law firm in Indonesia, working with leading international and regional clients across industries."
-configatron.site_name = "Atama Law | Precise & Personalised"
-configatron.site_name_mobile = "Atama Law | Precise & Personalised"
+configatron.site_name = "Atama Law"
+configatron.site_name_mobile = "Atama Law"
 configatron.support_name = "Atama Law (Support Team)"
 configatron.support_email = "info@atamalaw.com"
 configatron.company_name = "Atama Law"

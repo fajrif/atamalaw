@@ -4,6 +4,7 @@
   <thead>
     <tr>
       <th>ID</th>
+      <th>Image</th>
       <th>Title</th>
       <th>Headline</th>
       <th></th>
@@ -13,6 +14,7 @@
     <% for event in @events %>
       <tr>
 				<td><%= event.id %></td>
+				<td><%= image_tag event.image_url(:thumb), style: "width:100px;" if event.image %></td>
 				<td><%= link_to event.title, admins_event_path(event) %></td>
 				<td><%= event.headline %></td>
         <td class="actions">

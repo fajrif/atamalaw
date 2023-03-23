@@ -50,6 +50,6 @@ class Admins::ServicesController < Admins::BaseController
   private
 
   def params_service
-    params.require(:service).permit(:image, :name, :headline, :description, :order_no)
+    params.require(:service).permit(:image, :name, :headline, :description, :order_no, :caption)
   end
 end

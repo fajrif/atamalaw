@@ -50,6 +50,6 @@ class Admins::IndustriesController < Admins::BaseController
   private
 
   def params_industry
-    params.require(:industry).permit(:image, :name, :headline, :description, :order_no)
+    params.require(:industry).permit(:image, :name, :headline, :description, :order_no, :caption)
   end
 end

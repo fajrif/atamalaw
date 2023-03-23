@@ -18,16 +18,21 @@ Rails.application.routes.draw do
     resources :services
   end
 
-	resources :attorneys, :only => [:index, :show]
-	resources :industries, :only => [:index, :show]
-	resources :services, :only => [:index, :show]
-  resource :contact, :only => [:create]
+  resource :contact, :only => [:show, :create]
 
-	match 'news', to: 'events#index', via: :get
-	match 'news/:id', to: 'events#show', as: :get_news, via: :get
+	match 'team', to: 'attorneys#index', via: :get
+	match 'team/:id', to: 'attorneys#show', via: :get, as: :get_team
+
+	match 'insights', to: 'events#index', via: :get
+	match 'insights/:id', to: 'events#show', via: :get, as: :get_insight
+
+	match 'main-services', to: 'services#index', via: :get
+	match 'main-services/:id', to: 'services#show', via: :get, as: :get_main_service
+
+	match 'other-services', to: 'industries#index', via: :get
+	match 'other-services/:id', to: 'industries#show', via: :get, as: :get_other_service
+
 	match 'about', to: 'home#about', via: :get
-	match 'careers', to: 'home#careers', via: :get
 	match 'thank_you', to: 'home#thank_you', via: :get
-	match 'direct', to: 'contacts#direct', via: :post
   root :to => "home#index"
 end

@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema.define(version: 2023_03_22_134210) do
+ActiveRecord::Schema.define(version: 2023_03_23_053635) do
 
   create_table "active_storage_attachments", force: :cascade do |t|
     t.string "name", null: false
@@ -76,7 +76,6 @@ ActiveRecord::Schema.define(version: 2023_03_22_134210) do
     t.string "slug"
     t.integer "gender"
     t.string "linkedin"
-    t.string "photo"
     t.string "location", default: "Jakarta"
     t.index ["email"], name: "index_attorneys_on_email", unique: true
     t.index ["name"], name: "index_attorneys_on_name"
@@ -106,6 +105,9 @@ ActiveRecord::Schema.define(version: 2023_03_22_134210) do
     t.text "description", null: false
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
+    t.string "phone"
+    t.string "company_name"
+    t.string "title"
     t.index ["email"], name: "index_contacts_on_email"
     t.index ["name"], name: "index_contacts_on_name"
   end
@@ -113,6 +115,8 @@ ActiveRecord::Schema.define(version: 2023_03_22_134210) do
   create_table "coverages", force: :cascade do |t|
     t.integer "attorney_id"
     t.integer "industry_id"
+    t.index ["attorney_id"], name: "index_coverages_on_attorney_id"
+    t.index ["industry_id"], name: "index_coverages_on_industry_id"
   end
 
   create_table "events", force: :cascade do |t|
@@ -141,6 +145,26 @@ ActiveRecord::Schema.define(version: 2023_03_22_134210) do
     t.index ["sluggable_type"], name: "index_friendly_id_slugs_on_sluggable_type"
   end
 
+  create_table "gutentag_taggings", force: :cascade do |t|
+    t.integer "tag_id", null: false
+    t.integer "taggable_id", null: false
+    t.string "taggable_type", null: false
+    t.datetime "created_at", null: false
+    t.datetime "updated_at", null: false
+    t.index ["tag_id"], name: "index_gutentag_taggings_on_tag_id"
+    t.index ["taggable_type", "taggable_id", "tag_id"], name: "unique_taggings", unique: true
+    t.index ["taggable_type", "taggable_id"], name: "index_gutentag_taggings_on_taggable_type_and_taggable_id"
+  end
+
+  create_table "gutentag_tags", force: :cascade do |t|
+    t.string "name", null: false
+    t.datetime "created_at", null: false
+    t.datetime "updated_at", null: false
+    t.integer "taggings_count", default: 0, null: false
+    t.index ["name"], name: "index_gutentag_tags_on_name", unique: true
+    t.index ["taggings_count"], name: "index_gutentag_tags_on_taggings_count"
+  end
+
   create_table "industries", force: :cascade do |t|
     t.string "name", default: "", null: false
     t.string "headline", default: "", null: false
@@ -150,6 +174,7 @@ ActiveRecord::Schema.define(version: 2023_03_22_134210) do
     t.datetime "updated_at", null: false
     t.string "slug"
     t.integer "order_no"
+    t.string "caption"
     t.index ["name"], name: "index_industries_on_name", unique: true
     t.index ["slug"], name: "index_industries_on_slug", unique: true
   end
@@ -163,6 +188,7 @@ ActiveRecord::Schema.define(version: 2023_03_22_134210) do
     t.datetime "updated_at", null: false
     t.string "slug"
     t.integer "order_no"
+    t.string "caption"
     t.index ["name"], name: "index_services_on_name", unique: true
     t.index ["slug"], name: "index_services_on_slug", unique: true
   end
@@ -170,6 +196,8 @@ ActiveRecord::Schema.define(version: 2023_03_22_134210) do
   create_table "specialities", force: :cascade do |t|
     t.integer "attorney_id"
     t.integer "service_id"
+    t.index ["attorney_id"], name: "index_specialities_on_attorney_id"
+    t.index ["service_id"], name: "index_specialities_on_service_id"
   end
 
   add_foreign_key "active_storage_attachments", "active_storage_blobs", column: "blob_id"

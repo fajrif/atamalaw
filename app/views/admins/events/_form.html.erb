@@ -1,6 +1,13 @@
 <%= simple_form_for [:admins, @event], :html => { :class => 'form-horizontal' } do |f| %>
 	<%= f.error_notification %>
 	<div class="form-body">
+		<div class="form-group row">
+			<label class="control-label col-md-3"></label>
+			<div class="col-md-5">
+				<%= image_tag @event.image_url(:thumb) unless @event.image_url.nil? %>
+			</div>
+		</div>
+		<%= f.input :image, as: :file %>
 		<%= f.input :title %>
 		<%= f.input :headline %>
 		<textarea id="event_description" name="event[description]" class="col-md-12">

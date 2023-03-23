@@ -104,6 +104,8 @@ GEM
       activerecord (>= 4.0.0)
     globalid (1.1.0)
       activesupport (>= 5.0)
+    gutentag (2.1.0)
+      activerecord (>= 3.2.0)
     i18n (1.12.0)
       concurrent-ruby (~> 1.0)
     image_processing (1.12.2)
@@ -194,6 +196,8 @@ GEM
       bundler (>= 1.15.0)
       railties (= 6.1.7.3)
       sprockets-rails (>= 2.0.0)
+    rails-autocomplete (2.0.1)
+      rails (>= 4.0)
     rails-dom-testing (2.0.3)
       activesupport (>= 4.2.0)
       nokogiri (>= 1.6)
@@ -293,6 +297,7 @@ DEPENDENCIES
   devise
   ffaker
   friendly_id
+  gutentag (~> 2.1.0)
   image_processing (~> 1.2)
   jbuilder (~> 2.7)
   jquery-fileupload-rails (= 0.4.0)
@@ -306,6 +311,7 @@ DEPENDENCIES
   rabl
   rack-mini-profiler (~> 2.0)
   rails (~> 6.1.7, >= 6.1.7.3)
+  rails-autocomplete
   rmagick
   sass-rails (>= 5)
   selenium-webdriver (>= 4.0.0.rc1)

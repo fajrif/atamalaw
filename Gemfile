@@ -48,6 +48,8 @@ gem 'rabl'
 gem 'nokogiri'
 gem 'ffaker'
 gem 'jquery-fileupload-rails', '0.4.0'
+gem 'gutentag', '~> 2.1.0'
+gem 'rails-autocomplete'
 
 # Reduces boot times through caching; required in config/boot.rb
 gem 'bootsnap', '>= 1.4.4', require: false
