@@ -41,9 +41,6 @@
 
 /* responsive */
 @media only screen and (max-width: 767px) {
-	.navbar-area .mobile-responsive-nav .logo a > img {
-		content: url('logo2.png') !important;
-	}
 	.banner-bg {
 			padding-top: 270px;
 	}
@@ -99,6 +96,9 @@
 }
 
 @media only screen and (max-width: 991px) {
+	.navbar-area .mobile-responsive-nav .logo a > img {
+		content: url('logo2.png') !important;
+	}
 	.navbar-area {
 			position: absolute;
 			left: 0;

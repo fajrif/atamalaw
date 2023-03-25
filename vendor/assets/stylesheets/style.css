@@ -2470,7 +2470,8 @@ About Area
   /*height: 5px;*/
   border-top: 2px solid var(--greenColor);
   top: 0;
-  width: 400px;
+  /*width: 400px;*/
+  width: 200px;
 	margin-top: 15px;
 }
 .about-area .section-title span.title:before {

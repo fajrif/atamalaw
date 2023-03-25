@@ -227,7 +227,6 @@
     font-size: 14px;
   }
   .section-title h2 {
-    font-size: 24px;
 		margin-bottom: 10px;
 		padding-bottom: 0px;
   }
@@ -773,7 +772,7 @@
 	}
 	.features-area .pricing-link {
 		position: absolute;
-    top: 30%;
+    top: 50%;
     left: 20px;
 		background-color: unset;
 		max-width: 80%;
@@ -1344,7 +1343,7 @@
     padding-top: 50px;
   }
   .pb-70 {
-    padding-bottom: 20px;
+    padding-bottom: 50px;
   }
   .pt-45 {
     padding-top: 30px;
@@ -1359,10 +1358,10 @@
     padding-right: 0;
   }
   .mb-45 {
-    margin-bottom: 30px;
+    margin-bottom: 25px;
   }
   .mb-40 {
-    margin-bottom: 40px;
+    margin-bottom: 20px;
   }
   .ml-20 {
     margin-left: 0;
@@ -1376,9 +1375,6 @@
   }
   .section-title span {
     font-size: 14px;
-  }
-  .section-title h2 {
-    font-size: 30px;
   }
   .section-title p {
     padding-top: 10px;
@@ -1408,11 +1404,11 @@
 	.pricing-item h3 {
 		font-size: 2vh;
 	}
+	.section-title h3 {
+		padding-bottom: 10px;
+	}
   h3 {
     font-size: 23px;
-  }
-  .text-end {
-    text-align: left !important;
   }
   .float-end {
     float: left !important;
@@ -1453,7 +1449,7 @@
   }
   /* Banner CSS */
   .banner-bg {
-		padding: 300px 0 20px 0;
+		padding: 200px 0 100px 0;
   }
   .banner-content {
     margin-bottom: 30px;
@@ -1619,8 +1615,8 @@
   }
   /* Inner Banner CSS */
   .inner-banner .inner-title {
-		padding-top: 120px;
-    padding-bottom: 50px;
+		padding-top: 150px;
+    padding-bottom: 150px;
   }
   .inner-banner .inner-title h3 {
     font-size: 45px;
@@ -1846,9 +1842,6 @@
   }
   .pricing-card .default-btn {
     padding: 10px 26px;
-  }
-  .pricing-item {
-    padding: 33px 30px 30px;
   }
 	.about-services-area .pricing-item {
 		min-height: 450px !important;
@@ -2155,7 +2148,7 @@
     font-size: 14px;
   }
   .copyright-area .copyright-list li {
-    margin-right: 10px;
+    margin-right: 10px !important;
   }
   .copyright-area .copyright-list li:last-child {
     margin-right: 0;
@@ -2173,9 +2166,6 @@
   .container-fluid {
     max-width: 960px !important;
     margin: 0 auto !important;
-  }
-  .section-title h2 {
-    font-size: 35px;
   }
 	.pricing-item h3 {
 		font-size: 2.6vh;
@@ -2305,9 +2295,6 @@
   }
   .team-card .content {
     padding: 35px 20px;
-  }
-  .pricing-item {
-    padding: 35px 25px 32px;
   }
   .pricing-item .pricing-box {
     width: 70px;
