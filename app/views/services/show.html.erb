@@ -1,7 +1,8 @@
 <div class="inner-banner" style="background-image: url(<%= @service.image_url %>);">
 		<div class="container">
 			<div class="inner-title text-end">
-				<h4>Main Services</h4>
+				<h4 class="d-none d-md-block">Main Services</h4>
+				<h4 class="d-block d-md-none"><%= @service.name %></h4>
 			</div>
 		</div>
 </div>

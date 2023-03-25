@@ -165,7 +165,7 @@
     padding-top: 50px;
   }
   .pb-70 {
-    padding-bottom: 20px;
+    /*padding-bottom: 20px;*/
   }
   .pt-50 {
     padding-top: 30px;
@@ -515,6 +515,11 @@
     font-size: 35px;
 		margin-bottom: 20px;
   }
+	.features-area .pricing-link a {
+    color: var(--whiteColor);
+    font-weight: 500;
+    font-size: larger;
+	}
   /* Inner Banner CSS End */
   /* About Area CSS */
   .about-img .img1 {
@@ -768,9 +773,10 @@
 	}
 	.features-area .pricing-link {
 		position: absolute;
-    top: 50%;
+    top: 30%;
     left: 20px;
 		background-color: unset;
+		max-width: 80%;
 	}
 	.features-area .pricing-link > .underline {
 		font-size: 18px;
@@ -902,7 +908,7 @@
   }
   .blog-details-content .tag-list li {
     font-size: 14px;
-    margin-right: 30px;
+    margin-right: 10px;
   }
   .blog-details-content .tag-list li::before {
     right: -17px;
@@ -2663,6 +2669,9 @@
     text-transform: capitalize;
 		font-weight: 700;
   }
+  .mobile-responsive-nav .mobile-responsive-menu.mean-container .mean-nav ul li:first-child a {
+		margin-top: 20px;
+	}
   .mobile-responsive-nav .mobile-responsive-menu.mean-container .mean-nav ul li a i {
     display: none;
   }
