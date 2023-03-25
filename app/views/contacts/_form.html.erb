@@ -1,0 +1,47 @@
+<%= simple_form_for(@contact, :url => { :action => "create" }, :method => :post, :wrapper => :golan) do |f| %>
+<div class="contact-max-width">
+		<div class="row">
+				<div class="col-lg-7">
+						<div class="contact-form">
+								<div class="row">
+									<div class="col-lg-12 col-md-12">
+										<%= f.input :company_name, label: "Company Name" %>
+									</div>
+									<div class="col-lg-12 col-md-12">
+										<%= f.input :name, label: "Name" %>
+									</div>
+									<div class="col-lg-12 col-md-12">
+										<%= f.input :title, label: "Title" %>
+									</div>
+									<div class="col-lg-12 col-md-12">
+										<%= f.input :phone, label: "Phone Number" %>
+									</div>
+									<div class="col-lg-12 col-md-12">
+										<%= f.input :email, label: "Email" %>
+									</div>
+								</div>
+						</div>
+				</div>
+				<div class="col-lg-4 offset-lg-1">
+						<div class="contact-form">
+									<div class="row">
+										<div class="col-lg-12 col-md-12 pt-50">
+											<%= f.input :description, as: :text, label: "Inquiry", input_html: { rows: 10 } %>
+										</div>
+										<div class="col-lg-12 col-md-12">
+												<button type="submit" class="default-btn">
+														Send Message
+												</button>
+										</div>
+									</div>
+						</div>
+				</div>
+		</div>
+</div>
+<% end %>
+<style>
+	abbr[title] {
+		text-decoration: none;
+    color: red;
+	}
+</style>

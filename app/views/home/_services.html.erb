@@ -1,38 +1,30 @@
-<!-- Classes Area -->
-<div class="classes-area ptb-70">
+<div class="classes-area pb-70">
 		<div class="container">
-				<div class="row text-center text-md-start">
-						<div class="col-lg-6">
-							<div class="section-title">
-								<h2>SERVICES</h2>
-							</div>
-						</div>
-						<div class="col-lg-6">
-							<div class="section-title">
-								<p>
-									GHP Law Firm is equipped to handle your legal needs in the rapidly developing Southeast Asian market. Our team of seasoned attorneys and deep understanding of the local legal landscape enable us to provide the support and guidance necessary for success in this dynamic region. Let us help you navigate the complexities of Southeast Asian law and achieve your business goals.
-								</p>
-							</div>
-						</div>
-				</div>
-				<div class="classes-slider owl-carousel owl-theme ptb-50">
-					<% @services.each do |s| %>
-						<div class="classes-card">
-							<%= link_to service_path(s), class: "classes-img" do %>
-								<%= image_tag(s.image_url) %>
-							<% end %>
-							<div class="classes-content">
-								<%= link_to s.name, service_path(s), class: "underline" %>
-							</div>
-						</div>
-					<% end %>
-				</div>
 				<div class="row">
-					<div class="col-lg-6 text-center text-md-start">
-						<a href="<%= services_path %>" class="default-btn">See Our Practice Areas</a>
+					<div class="col-md-6 section-title text-center text-md-start">
+						<h2>Services</h2>
 					</div>
+					<div class="col-md-6 section-title text-center text-md-end">
+						<a href="<%= main_services_path %>" class="underline">View All Services</a>
+					</div>
+				</div>
+				<div class="row pt-50">
+						<div class="col-lg-6 col-md-6 col-12">
+							<div class="class-img">
+								<%= image_tag("main-services.png") %>
+							</div>
+							<div class="class-content">
+								<h4><%= link_to "Main Services", main_services_path %></h4>
+							</div>
+						</div>
+						<div class="col-lg-6 col-md-6 col-12">
+							<div class="class-img">
+								<%= image_tag("other-services.png") %>
+							</div>
+							<div class="class-content">
+								<h4><%= link_to "Other Services", other_services_path %></h4>
+							</div>
+						</div>
 				</div>
 		</div>
 </div>
-<!-- Classes Area End -->
-

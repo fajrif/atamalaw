@@ -1,3 +1,141 @@
+.pt-150 {
+  padding-top: 150px;
+}
+
+.ptb-100 {
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+
+.pt-100 {
+  padding-top: 100px;
+}
+
+.pb-100 {
+  padding-bottom: 100px;
+}
+
+.ptb-70 {
+  padding-top: 70px;
+  padding-bottom: 70px;
+}
+
+.ptb-50 {
+  padding-top: 50px !important;
+  padding-bottom: 50px !important;
+}
+
+.pt-70 {
+  padding-top: 70px;
+}
+
+.pb-70 {
+  padding-bottom: 70px;
+}
+
+.pt-50 {
+  padding-top: 50px;
+}
+
+.pt-45 {
+  padding-top: 45px;
+}
+
+.pt-20 {
+  padding-top: 20px;
+}
+
+.pl-20 {
+  padding-left: 20px;
+}
+
+.pr-20 {
+  padding-right: 20px;
+}
+
+.pb-10 {
+  padding-bottom: 10px;
+}
+
+.pb-50 {
+  padding-bottom: 50px;
+}
+
+.mb-45 {
+  margin-bottom: 45px;
+}
+.mb-40 {
+  margin-bottom: 40px;
+}
+.mb-35 {
+  margin-bottom: 35px;
+}
+
+.ml-20 {
+  margin-left: 20px;
+}
+
+.mr-20 {
+  margin-right: 20px;
+}
+
+.mr-30 {
+  margin-right: 30px;
+}
+
+.mr-40 {
+  margin-right: 40px;
+}
+.mr-50 {
+  margin-right: 50px;
+}
+.mr-60 {
+  margin-right: 60px !important;
+}
+
+.mb-20 {
+  margin-bottom: 20px;
+}
+
+.mb-30 {
+  margin-bottom: 30px;
+}
+
+.mb-70 {
+  margin-bottom: 70px;
+}
+
+.mt-10 {
+	margin-top: 10px;
+}
+
+.border-radius-5 {
+  border-radius: 5px;
+}
+
+.border-radius-50 {
+  border-radius: 50px;
+}
+
+.border-radius-0 {
+  border-radius: 0;
+}
+
+.border-radius-0 img {
+  border-radius: 0;
+}
+
+.box-shadow {
+  -webkit-box-shadow: 0 0 15px rgba(0, 0, 0, 0.06);
+          box-shadow: 0 0 15px rgba(0, 0, 0, 0.06);
+}
+.text-right {
+	text-align: right;
+}
+.text-left {
+	text-align: left;
+}
+
 @media only screen and (max-width: 767px) {
   /* Default CSS */
   :root {
@@ -63,6 +201,12 @@
   .mr-20 {
     margin-right: 0;
   }
+  .mr-50 {
+    margin-right: 0;
+  }
+  .mr-60 {
+    margin-right: 15px !important;
+  }
 	.pricing-item h3 {
 		font-size: 3vh;
 	}
@@ -88,10 +232,18 @@
 		padding-bottom: 0px;
   }
   .section-title p {
-    padding-top: 10px;
+		margin-bottom: 30px;
   }
+  .section-title h3 {
+		padding-bottom: 10px;
+  }
+	.about-area .section-headline h3 {
+		line-height: 1.7;
+    font-size: larger;
+	}
 	.footer-area .copyright-area .logo > img {
-		width:100px;
+		width: 150px;
+    margin: 20px 0;
 	}
 	.copyright-area span > a {
 		margin-bottom: 5px;
@@ -203,6 +355,7 @@
   }
   .banner-content p {
     margin-bottom: 20px;
+		width: auto;
   }
   .banner-content .banner-content-vector {
     display: none;
@@ -411,7 +564,7 @@
     right: 0;
     width: 95%;
     height: 95%;
-    border: 3px solid var(--redColor);
+    border: 3px solid var(--greenColor);
   }
   .about-img3 {
     padding-bottom: 70px;
@@ -575,7 +728,6 @@
     padding: 10px 26px;
   }
   .pricing-item {
-    padding: 33px 25px 30px;
 		height: auto !important;
   }
 	.about-services-area .pricing-item {
@@ -699,7 +851,7 @@
     width: 35px;
     height: 35px;
     line-height: 35px !important;
-    border-color: var(--redColor) !important;
+    border-color: var(--greenColor) !important;
   }
   .blog-area .owl-nav .owl-next {
     position: inherit;
@@ -713,7 +865,7 @@
     width: 35px;
     height: 35px;
     line-height: 35px !important;
-    border-color: var(--redColor) !important;
+    border-color: var(--greenColor) !important;
   }
   .blog-item .content ul li {
     margin-right: 15px;
@@ -1091,11 +1243,16 @@
     margin: 0 0 10px;
   }
   .copyright-area .copyright-list li {
-    margin-right: 10px;
+    margin-right: 15px;
+		margin-left: 15px;
   }
   .copyright-area .copyright-list li:last-child {
-    margin-right: 0;
+    /*margin-right: 0;*/
   }
+	.copyright-area .copy-right-text p a,
+	.copyright-area .copy-right-text p span {
+		margin-right: 10px;
+	}
   .copyright-area .copy-right-text {
     float: none;
     text-align: center;
@@ -1511,7 +1668,7 @@
     right: 0;
     width: 95%;
     height: 95%;
-    border: 3px solid var(--redColor);
+    border: 3px solid var(--greenColor);
   }
   /* Classes Area CSS */
   .classes-item {
@@ -1780,7 +1937,7 @@
     width: 35px;
     height: 35px;
     line-height: 35px !important;
-    border-color: var(--redColor) !important;
+    border-color: var(--greenColor) !important;
   }
   .blog-area .owl-nav .owl-next {
     position: inherit;
@@ -1794,7 +1951,7 @@
     width: 35px;
     height: 35px;
     line-height: 35px !important;
-    border-color: var(--redColor) !important;
+    border-color: var(--greenColor) !important;
   }
   .blog-item .content ul li {
     margin-right: 15px;
@@ -2116,7 +2273,7 @@
     right: 0;
     width: 95%;
     height: 95%;
-    border: 3px solid var(--redColor);
+    border: 3px solid var(--greenColor);
   }
   .about-img3 .img1 {
     width: 90%;
@@ -2270,7 +2427,7 @@
   }
   .side-bar-widget .widget-popular-post .item .info p {
     font-size: 15px;
-    color: var(--redColor);
+    color: var(--greenColor);
     margin-bottom: 5px;
   }
   .side-bar-widget .widget-popular-post .item .info .title-text {
@@ -2322,7 +2479,7 @@
     right: 0;
     width: 95%;
     height: 95%;
-    border: 3px solid var(--redColor);
+    border: 3px solid var(--greenColor);
   }
   /* Team Area CSS */
   .team-item .team-social {
@@ -2519,7 +2676,7 @@
     border-bottom: none !important;
   }
   .mobile-responsive-nav .mobile-responsive-menu.mean-container .mean-nav ul li a.active {
-    color: var(--redColor);
+    color: var(--greenColor);
   }
   .mobile-responsive-nav .mobile-responsive-menu.mean-container .mean-nav ul li li a {
     font-size: 15px;
@@ -2551,10 +2708,10 @@
     width: 35px;
     height: 30px;
     padding-top: 6px;
-    color: var(--redColor);
+    color: var(--greenColor);
   }
   .mobile-responsive-nav .mean-container a.meanmenu-reveal span {
-    background: var(--redColor);
+    background: var(--greenColor);
     height: 4px;
     margin-top: -6px;
     border-radius: 0;
@@ -2568,7 +2725,7 @@
   }
   .mobile-responsive-nav .mean-container .logo {
 		position: absolute;
-    margin-top: 15px;
+    /*margin-top: 15px;*/
 		z-index: 999;
   }
 	.img-lorem > img {
@@ -2662,21 +2819,21 @@
     font-size: 15px;
   }
   /* Single Content */
-  .single-content h1 {
-    font-size: 28px;
-  }
-  .single-content h2 {
-    font-size: 26px;
-  }
-  .single-content h3 {
-    font-size: 23px;
-  }
-  .single-content h4 {
-    font-size: 21px;
-  }
-  .single-content h5 {
-    font-size: 20px;
-  }
+  /*.single-content h1 {*/
+    /*font-size: 28px;*/
+  /*}*/
+  /*.single-content h2 {*/
+    /*font-size: 26px;*/
+  /*}*/
+  /*.single-content h3 {*/
+    /*font-size: 23px;*/
+  /*}*/
+  /*.single-content h4 {*/
+    /*font-size: 21px;*/
+  /*}*/
+  /*.single-content h5 {*/
+    /*font-size: 20px;*/
+  /*}*/
   .hero-content-mt {
     padding-bottom: 0;
   }

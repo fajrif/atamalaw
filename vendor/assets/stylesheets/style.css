@@ -30,10 +30,13 @@ Default CSS
   --bodyFonts: 'Noto Sans', sans-serif;
   --redColor: #DA1D25;
   --titleColor: #000000;
-  --bodyColor: #555555;
+  --bodyColor: #000;
   --whiteColor: #ffffff;
-  --greenColor: #144B51;
+  --greenColor: #274521;
+  --lightGreenColor: #71986A;
+  --lightGreyColor: #EFEFEF;
   --darkBlueColor: #222d3f;
+  --blackColor: #000;
   --fontSize: 16px;
   --transition: .5s;
 }
@@ -61,11 +64,12 @@ a {
   -webkit-transition: var(--transition);
   transition: var(--transition);
   text-decoration: none;
-	color: var(--greenColor);
+	color: var(--blackColor);
 }
 
 a:hover, a:focus {
   text-decoration: none;
+	color: var(--greenColor);
 }
 
 strong {
@@ -109,138 +113,6 @@ dl, ol, ul {
 
 img {
   max-width: 100%;
-}
-
-.pt-150 {
-  padding-top: 150px;
-}
-
-.ptb-100 {
-  padding-top: 100px;
-  padding-bottom: 100px;
-}
-
-.pt-100 {
-  padding-top: 100px;
-}
-
-.pb-100 {
-  padding-bottom: 100px !important;
-}
-
-.ptb-70 {
-  padding-top: 70px;
-  padding-bottom: 70px;
-}
-
-.ptb-50 {
-  padding-top: 50px;
-  padding-bottom: 50px;
-}
-
-.pt-70 {
-  padding-top: 70px;
-}
-
-.pb-70 {
-  padding-bottom: 70px;
-}
-
-.pt-50 {
-  padding-top: 50px;
-}
-
-.pt-45 {
-  padding-top: 45px;
-}
-
-.pt-20 {
-  padding-top: 20px;
-}
-
-.pl-20 {
-  padding-left: 20px;
-}
-
-.pr-20 {
-  padding-right: 20px;
-}
-
-.pb-10 {
-  padding-bottom: 10px;
-}
-
-.pb-50 {
-  padding-bottom: 50px;
-}
-
-.mb-45 {
-  margin-bottom: 45px;
-}
-.mb-40 {
-  margin-bottom: 40px;
-}
-.mb-35 {
-  margin-bottom: 35px;
-}
-
-.ml-20 {
-  margin-left: 20px;
-}
-
-.mr-20 {
-  margin-right: 20px;
-}
-
-.mr-30 {
-  margin-right: 30px;
-}
-
-.mr-40 {
-  margin-right: 40px;
-}
-
-.mb-20 {
-  margin-bottom: 20px;
-}
-
-.mb-30 {
-  margin-bottom: 30px;
-}
-
-.mb-70 {
-  margin-bottom: 70px;
-}
-
-.mt-10 {
-	margin-top: 10px;
-}
-
-.border-radius-5 {
-  border-radius: 5px !important;
-}
-
-.border-radius-50 {
-  border-radius: 50px !important;
-}
-
-.border-radius-0 {
-  border-radius: 0 !important;
-}
-
-.border-radius-0 img {
-  border-radius: 0 !important;
-}
-
-.box-shadow {
-  -webkit-box-shadow: 0 0 15px rgba(0, 0, 0, 0.06);
-          box-shadow: 0 0 15px rgba(0, 0, 0, 0.06);
-}
-.text-right {
-	text-align: right !important;
-}
-.text-left {
-	text-align: left !important;
 }
 
 .default-btn {
@@ -332,17 +204,17 @@ img {
 }
 
 .default-btn.two:hover::before {
-  background-color: var(--redColor);
+  background-color: var(--lightGreenColor);
 }
 
 .section-title span {
-  color: var(--redColor);
+  color: var(--greenColor);
   display: block;
   margin-bottom: 7px;
 }
 
 .section-title h2 {
-  color: var(--greenColor);
+  color: #000;
   font-size: 26px;
   margin-top: 0;
   line-height: 1.2;
@@ -351,12 +223,12 @@ img {
 	padding-bottom: 15px;
 }
 .section-title h3 {
-  color: var(--greenColor);
+  color: #000;
   font-size: 20px;
   margin-top: 0;
   line-height: 1.2;
   margin-bottom: 0;
-	font-weight: 600;
+	font-weight: 400;
 	padding-bottom: 15px;
 }
 .subscribe-area h3,
@@ -384,16 +256,15 @@ img {
 	color: var(--whiteColor);
 	margin: 20px 0;
 }
-
 .underline {
- text-decoration: none;
- position: relative;
+	text-decoration: none;
+	position: relative;
 }
 
 .underline:after {
 	position: absolute;
 	content: '';
-	height: 2px;
+	height: 1px;
 	/* adjust this to move up and down. you may have to adjust the line height of the paragraph if you move it down a lot. */
 	bottom: -4px;
 	/* center - (optional) use with adjusting width   */
@@ -401,7 +272,7 @@ img {
 	left: 0;
 	right: 0;
 	width: 50%;
-	background: var(--whiteColor);
+	background: var(--blackColor);
 	-o-transition:.5s;
 	-ms-transition:.5s;
 	-moz-transition:.5s;
@@ -412,6 +283,7 @@ img {
 /* optional hover classes used with anmiation */
 .underline:hover:after {
 	width: 80%;
+	background: var(--greenColor);
 }
 
 .top-header {
@@ -450,7 +322,7 @@ img {
           transform: translateY(-50%);
   left: 0;
   font-size: 20px;
-  color: var(--redColor);
+  color: var(--greenColor);
 }
 
 .header-left ul li a {
@@ -460,7 +332,7 @@ img {
 }
 
 .header-left ul li a:hover {
-  color: var(--redColor);
+  color: var(--lightGreenColor);
 }
 
 .header-right {
@@ -490,7 +362,7 @@ img {
 }
 
 .header-right ul li a:hover {
-  color: var(--redColor);
+  color: var(--lightGreenColor);
 }
 
 /*================================
@@ -526,8 +398,8 @@ Navbar Area
 }
 
 .desktop-nav .navbar .navbar-nav {
-  margin-left: 60px;
-  margin-right: auto;
+  margin-left: auto;
+  margin-right: 0;
 }
 
 .desktop-nav .navbar .navbar-nav .nav-item {
@@ -559,7 +431,7 @@ Navbar Area
 .desktop-nav .navbar .navbar-nav .nav-item a {
   font-size: var(--fontSize);
 	font-weight: 400;
-  color: var(--greenColor);
+  color: var(--blackColor);
   position: relative;
   z-index: 1;
   padding-left: 0;
@@ -569,7 +441,7 @@ Navbar Area
 	margin-left: 20px;
 	margin-right: 20px;
 }
-.navbar-area:not(.is-sticky) .desktop-nav .navbar .navbar-nav .nav-item a.nav-parent,
+.navbar-area:not(.is-sticky) .desktop-nav .navbar:not(.navbar-dark) .navbar-nav .nav-item a.nav-parent,
 .navbar-area:not(.is-sticky) .others-options .optional-item a {
   color: var(--whiteColor);
 }
@@ -578,7 +450,7 @@ Navbar Area
 }
 
 .desktop-nav .navbar .navbar-nav .nav-item a.nav-parent:hover, .desktop-nav .navbar .navbar-nav .nav-item a.nav-parent:focus, .desktop-nav .navbar .navbar-nav .nav-item a.nav-parent.active {
-  color: var(--redColor) !important;
+  color: var(--lightGreenColor) !important;
 }
 
 .desktop-nav .navbar .navbar-nav .nav-item .dropdown-menu {
@@ -630,7 +502,7 @@ Navbar Area
 }
 
 .desktop-nav .navbar .navbar-nav .nav-item .dropdown-menu li a:hover, .desktop-nav .navbar .navbar-nav .nav-item .dropdown-menu li a:focus, .desktop-nav .navbar .navbar-nav .nav-item .dropdown-menu li a.active {
-  color: var(--redColor);
+  color: var(--lightGreenColor);
 }
 
 .desktop-nav .navbar .navbar-nav .nav-item .dropdown-menu li a.dropdown-toggle {
@@ -666,7 +538,7 @@ Navbar Area
 }
 
 .desktop-nav .navbar .navbar-nav .nav-item .dropdown-menu li .dropdown-menu li a:hover, .desktop-nav .navbar .navbar-nav .nav-item .dropdown-menu li .dropdown-menu li a:focus, .desktop-nav .navbar .navbar-nav .nav-item .dropdown-menu li .dropdown-menu li a.active {
-  color: var(--redColor);
+  color: var(--lightGreenColor);
 }
 
 .desktop-nav .navbar .navbar-nav .nav-item .dropdown-menu li .dropdown-menu li .dropdown-menu {
@@ -682,7 +554,7 @@ Navbar Area
 }
 
 .desktop-nav .navbar .navbar-nav .nav-item .dropdown-menu li .dropdown-menu li .dropdown-menu li a:hover, .desktop-nav .navbar .navbar-nav .nav-item .dropdown-menu li .dropdown-menu li .dropdown-menu li a:focus, .desktop-nav .navbar .navbar-nav .nav-item .dropdown-menu li .dropdown-menu li .dropdown-menu li a.active {
-  color: var(--redColor);
+  color: var(--lightGreenColor);
 }
 
 .desktop-nav .navbar .navbar-nav .nav-item .dropdown-menu li .dropdown-menu li .dropdown-menu li .dropdown-menu {
@@ -697,7 +569,7 @@ Navbar Area
 }
 
 .desktop-nav .navbar .navbar-nav .nav-item .dropdown-menu li .dropdown-menu li .dropdown-menu li .dropdown-menu li a:hover, .desktop-nav .navbar .navbar-nav .nav-item .dropdown-menu li .dropdown-menu li .dropdown-menu li .dropdown-menu li a:focus, .desktop-nav .navbar .navbar-nav .nav-item .dropdown-menu li .dropdown-menu li .dropdown-menu li .dropdown-menu li a.active {
-  color: var(--redColor);
+  color: var(--lightGreenColor);
 }
 
 .desktop-nav .navbar .navbar-nav .nav-item .dropdown-menu li .dropdown-menu li .dropdown-menu li .dropdown-menu li .dropdown-menu {
@@ -712,7 +584,7 @@ Navbar Area
 }
 
 .desktop-nav .navbar .navbar-nav .nav-item .dropdown-menu li .dropdown-menu li .dropdown-menu li .dropdown-menu li .dropdown-menu li a:hover, .desktop-nav .navbar .navbar-nav .nav-item .dropdown-menu li .dropdown-menu li .dropdown-menu li .dropdown-menu li .dropdown-menu li a:focus, .desktop-nav .navbar .navbar-nav .nav-item .dropdown-menu li .dropdown-menu li .dropdown-menu li .dropdown-menu li .dropdown-menu li a.active {
-  color: var(--redColor);
+  color: var(--lightGreenColor);
 }
 
 .desktop-nav .navbar .navbar-nav .nav-item .dropdown-menu li .dropdown-menu li .dropdown-menu li .dropdown-menu li .dropdown-menu li .dropdown-menu {
@@ -727,7 +599,7 @@ Navbar Area
 }
 
 .desktop-nav .navbar .navbar-nav .nav-item .dropdown-menu li .dropdown-menu li .dropdown-menu li .dropdown-menu li .dropdown-menu li .dropdown-menu li a:hover, .desktop-nav .navbar .navbar-nav .nav-item .dropdown-menu li .dropdown-menu li .dropdown-menu li .dropdown-menu li .dropdown-menu li .dropdown-menu li a:focus, .desktop-nav .navbar .navbar-nav .nav-item .dropdown-menu li .dropdown-menu li .dropdown-menu li .dropdown-menu li .dropdown-menu li .dropdown-menu li a.active {
-  color: var(--redColor);
+  color: var(--lightGreenColor);
 }
 
 .desktop-nav .navbar .navbar-nav .nav-item .dropdown-menu li .dropdown-menu li .dropdown-menu li .dropdown-menu li .dropdown-menu li .dropdown-menu li .dropdown-menu {
@@ -742,11 +614,11 @@ Navbar Area
 }
 
 .desktop-nav .navbar .navbar-nav .nav-item .dropdown-menu li .dropdown-menu li .dropdown-menu li .dropdown-menu li .dropdown-menu li .dropdown-menu li .dropdown-menu li a:hover, .desktop-nav .navbar .navbar-nav .nav-item .dropdown-menu li .dropdown-menu li .dropdown-menu li .dropdown-menu li .dropdown-menu li .dropdown-menu li .dropdown-menu li a:focus, .desktop-nav .navbar .navbar-nav .nav-item .dropdown-menu li .dropdown-menu li .dropdown-menu li .dropdown-menu li .dropdown-menu li .dropdown-menu li .dropdown-menu li a.active {
-  color: var(--redColor);
+  color: var(--lightGreenColor);
 }
 
 .desktop-nav .navbar .navbar-nav .nav-item .dropdown-menu li .dropdown-menu li .dropdown-menu li .dropdown-menu li .dropdown-menu li .dropdown-menu li.active a {
-  color: var(--redColor);
+  color: var(--lightGreenColor);
 }
 
 .desktop-nav .navbar .navbar-nav .nav-item .dropdown-menu li .dropdown-menu li .dropdown-menu li .dropdown-menu li .dropdown-menu li .dropdown-menu li:hover .dropdown-menu {
@@ -756,7 +628,7 @@ Navbar Area
 }
 
 .desktop-nav .navbar .navbar-nav .nav-item .dropdown-menu li .dropdown-menu li .dropdown-menu li .dropdown-menu li .dropdown-menu li.active a {
-  color: var(--redColor);
+  color: var(--greenColor);
 }
 
 .desktop-nav .navbar .navbar-nav .nav-item .dropdown-menu li .dropdown-menu li .dropdown-menu li .dropdown-menu li .dropdown-menu li:hover .dropdown-menu {
@@ -766,7 +638,7 @@ Navbar Area
 }
 
 .desktop-nav .navbar .navbar-nav .nav-item .dropdown-menu li .dropdown-menu li .dropdown-menu li .dropdown-menu li.active a {
-  color: var(--redColor);
+  color: var(--greenColor);
 }
 
 .desktop-nav .navbar .navbar-nav .nav-item .dropdown-menu li .dropdown-menu li .dropdown-menu li .dropdown-menu li:hover .dropdown-menu {
@@ -776,7 +648,7 @@ Navbar Area
 }
 
 .desktop-nav .navbar .navbar-nav .nav-item .dropdown-menu li .dropdown-menu li .dropdown-menu li.active a {
-  color: var(--redColor);
+  color: var(--greenColor);
 }
 
 .desktop-nav .navbar .navbar-nav .nav-item .dropdown-menu li .dropdown-menu li .dropdown-menu li:hover .dropdown-menu {
@@ -786,7 +658,7 @@ Navbar Area
 }
 
 .desktop-nav .navbar .navbar-nav .nav-item .dropdown-menu li .dropdown-menu li.active a {
-  color: var(--redColor);
+  color: var(--greenColor);
 }
 
 .desktop-nav .navbar .navbar-nav .nav-item .dropdown-menu li .dropdown-menu li:hover .dropdown-menu {
@@ -796,7 +668,7 @@ Navbar Area
 }
 
 .desktop-nav .navbar .navbar-nav .nav-item .dropdown-menu li.active a {
-  color: var(--redColor);
+  color: var(--greenColor);
 }
 
 .desktop-nav .navbar .navbar-nav .nav-item .dropdown-menu li:hover .dropdown-menu {
@@ -860,7 +732,7 @@ Navbar Area
   line-height: 55px;
   font-size: 26px;
   text-align: center;
-  background-color: var(--redColor);
+  background-color: var(--greenColor);
   color: var(--whiteColor);
   -webkit-transform: var(--transition);
           transform: var(--transition);
@@ -868,7 +740,7 @@ Navbar Area
 
 .others-options .optional-item .side-menu a:hover {
   background-color: var(--whiteColor);
-  color: var(--redColor);
+  color: var(--lightGreenColor);
 }
 
 .optional-item-cart {
@@ -886,7 +758,7 @@ Navbar Area
   display: inline-block;
   padding: 2px 6px;
   color: var(--whiteColor);
-  background-color: var(--redColor);
+  background-color: var(--greenColor);
   font-size: 9px;
   border-radius: 50px;
   -webkit-transition: var(--transition);
@@ -894,7 +766,7 @@ Navbar Area
 }
 
 .optional-item-cart:hover {
-  color: var(--redColor);
+  color: var(--lightGreenColor);
 }
 
 .optional-item-cart:hover span {
@@ -907,7 +779,7 @@ Navbar Area
 
 .optional-item a.optional-item-cart i:hover,
 .search-btn a i:hover {
-  color: var(--redColor);
+  color: var(--lightGreenColor);
 }
 
 .searchmodal .modal-dialog {
@@ -959,7 +831,7 @@ Navbar Area
 }
 
 .searchmodal .modal-header button.close:hover, .searchmodal .modal-header button.close:focus {
-	background-color: var(--redColor);
+	background-color: var(--greenColor);
 	color: var(--whiteColor);
 }
 
@@ -995,7 +867,7 @@ Navbar Area
 }
 
 .searchmodal .modal-search-form .search-field:focus {
-  border-color: var(--redColor);
+  border-color: var(--greenColor);
 }
 
 .searchmodal .modal-search-form .search-field:focus::-webkit-input-placeholder, .searchmodal .modal-search-form .search-field:focus:-ms-input-placeholder, .searchmodal .modal-search-form .search-field:focus::-ms-input-placeholder, .searchmodal .modal-search-form .search-field:focus::-webkit-input-placeholder {
@@ -1034,7 +906,7 @@ Navbar Area
 }
 
 .searchmodal .modal-search-form button:hover, .searchmodal .modal-search-form button:focus {
-  background-color: var(--redColor);
+  background-color: var(--greenColor);
   color: var(--whiteColor);
 }
 
@@ -1221,7 +1093,7 @@ Sidebar Modal
   line-height: 45px;
   text-align: center;
   background-color: rgba(0, 0, 0, 0.06);
-  color: var(--redColor);
+  color: var(--greenColor);
   font-size: 20px;
   border-radius: 5px;
   -webkit-transition: var(--transition);
@@ -1259,13 +1131,13 @@ Sidebar Modal
 }
 
 .sidebarmodal .modal-content .modal-body .contact-us .contact-item li:hover i {
-  background-color: var(--redColor);
+  background-color: var(--greenColor);
   border-radius: 50px;
   color: var(--whiteColor);
 }
 
 .sidebarmodal .modal-content .modal-body .contact-us .contact-item li:hover .content p a {
-  color: var(--redColor);
+  color: var(--lightGreenColor);
 }
 
 .sidebarmodal .modal-content .modal-body .sidebar-follow-us {
@@ -1300,14 +1172,14 @@ Sidebar Modal
   text-align: center;
   display: inline-block;
   background-color: transparent;
-  color: var(--redColor);
-  border: 1px solid var(--redColor);
+  color: var(--greenColor);
+  border: 1px solid var(--greenColor);
   -webkit-transition: var(--transition);
   transition: var(--transition);
 }
 
 .sidebarmodal .modal-content .modal-body .sidebar-follow-us .social-wrap li a:hover i {
-  background-color: var(--redColor);
+  background-color: var(--greenColor);
   color: var(--whiteColor);
 }
 
@@ -1345,7 +1217,7 @@ Sidebar Modal
   padding: 0 25px;
   max-width: 100%;
   color: var(--whiteColor);
-  border: 1px solid var(--redColor);
+  border: 1px solid var(--greenColor);
   font-size: 15px;
 }
 
@@ -1361,7 +1233,7 @@ Sidebar Modal
   top: 0;
   right: 0;
   height: 50px;
-  background-color: var(--redColor);
+  background-color: var(--greenColor);
   color: var(--whiteColor);
   padding: 10px 16px;
   font-size: 20px;
@@ -1418,11 +1290,17 @@ Main Banner Area
   color: var(--whiteColor);
   line-height: 1;
 }
+.banner-content h2 {
+	font-weight: 600;
+	color: var(--whiteColor);
+}
 
 .banner-content p {
-  color: var(--whiteColor);
-  margin-bottom: 25px;
-  max-width: 545px;
+	color: var(--whiteColor);
+	font-size: larger;
+	margin-bottom: 25px;
+	width: 600px;
+	margin: auto;
 }
 
 .banner-content .banner-content-vector {
@@ -1465,7 +1343,7 @@ Main Banner Area
   width: 10px;
   height: 10px;
   border-radius: 50%;
-  background-color: var(--redColor);
+  background-color: var(--greenColor);
   -webkit-box-shadow: 0px 4px 24px var(--whiteColor);
           box-shadow: 0px 4px 24px var(--whiteColor);
 }
@@ -1477,7 +1355,7 @@ Main Banner Area
   width: 10px;
   height: 10px;
   border-radius: 50%;
-  background-color: var(--redColor);
+  background-color: var(--greenColor);
   -webkit-box-shadow: 0px 4px 24px var(--whiteColor);
           box-shadow: 0px 4px 24px var(--whiteColor);
 }
@@ -1611,7 +1489,7 @@ Main Banner Area
 }
 
 .hero-content span {
-  color: var(--redColor);
+  color: var(--greenColor);
   display: block;
   margin-bottom: 15px;
 }
@@ -1634,7 +1512,7 @@ Main Banner Area
   position: absolute;
   left: 0;
   top: 0;
-  background: var(--redColor);
+  background: var(--greenColor);
   width: 100%;
   height: 100%;
   z-index: 1;
@@ -1927,7 +1805,7 @@ Main Banner Area
   font-size: 50px;
   line-height: 1;
   margin-bottom: 13px;
-  color: var(--redColor);
+  color: var(--greenColor);
   display: block;
 }
 
@@ -1946,7 +1824,7 @@ Main Banner Area
 .banner-bottom:hover::before {
   -webkit-transform: scale(1.25);
           transform: scale(1.25);
-  background-color: var(--redColor);
+  background-color: var(--greenColor);
 }
 
 .banner-bottom:hover i {
@@ -1990,8 +1868,8 @@ Inner Banner Area
 /*}*/
 
 .inner-banner .inner-title {
-  padding-top: 150px;
-  padding-bottom: 100px;
+	padding-top: 200px;
+	padding-bottom: 250px;
   position: relative;
   z-index: 1;
 }
@@ -2035,7 +1913,7 @@ Inner Banner Area
 }
 
 .inner-banner .inner-title ul li {
-  color: var(--redColor);
+  color: var(--greenColor);
   display: inline-block;
   position: relative;
   margin-right: 25px;
@@ -2067,7 +1945,7 @@ Inner Banner Area
 }
 
 .inner-banner .inner-title ul li a:hover {
-  color: var(--redColor);
+  color: var(--lightGreenColor);
 }
 
 .inner-bg1 {
@@ -2328,7 +2206,7 @@ Features Area
   z-index: -1;
   width: 0;
   height: 100%;
-  background-color: var(--redColor);
+  background-color: var(--greenColor);
   opacity: 0;
   -webkit-transition: all 0.3s ease-in;
   transition: all 0.3s ease-in;
@@ -2482,7 +2360,7 @@ About Area
   position: absolute;
   top: 3px;
   left: 0;
-  color: var(--redColor);
+  color: var(--greenColor);
 }
 
 .about-content .about-list ul li:last-child {
@@ -2510,7 +2388,7 @@ About Area
   width: 94%;
   height: 94%;
   background-color: transparent;
-  border: 6px solid var(--redColor);
+  border: 6px solid var(--greenColor);
 }
 
 .about-content-color .section-title h2 {
@@ -2583,6 +2461,51 @@ About Area
 .about-content-two p {
   color: var(--whiteColor);
   margin-bottom: 20px;
+}
+
+.about-area .section-title span.title:before,
+.about-area .section-title span.title:after {
+	content: "";
+  position: absolute;
+  /*height: 5px;*/
+  border-top: 2px solid var(--greenColor);
+  top: 0;
+  width: 400px;
+	margin-top: 15px;
+}
+.about-area .section-title span.title:before {
+	right: 100%;
+  margin-right: 25px;
+}
+.about-area .section-title span.title:after {
+	left: 100%;
+  margin-left: 25px;
+}
+.about-area .section-title span.title {
+	max-width: 350px;
+	display: inline-block;
+  position: relative;
+	word-break: break-word;
+	text-align: center;
+	font-size: 26px;
+	font-weight: 400;
+	line-height: 1.2;
+}
+.about-area .section-headline h3,
+.about-area .section-title span {
+	color: var(--greenColor);
+}
+.about-area .section-headline h3 {
+	max-width: 690px;
+	line-height: 2;
+}
+.about-area .about-description,
+.about-area .section-title-center,
+.about-area .section-headline {
+	display: flex;
+}
+.about-area .section-description {
+	max-width: 900px;
 }
 
 /*================================
@@ -2707,8 +2630,8 @@ Classes Area
   opacity: 0;
   -webkit-transition: var(--transition);
   transition: var(--transition);
-  border-top: 1px solid var(--redColor);
-  border-bottom: 1px solid var(--redColor);
+  border-top: 1px solid var(--greenColor);
+  border-bottom: 1px solid var(--greenColor);
 }
 
 .classes-item .classes-content::after {
@@ -2723,8 +2646,8 @@ Classes Area
   opacity: 0;
   -webkit-transition: var(--transition);
   transition: var(--transition);
-  border-left: 1px solid var(--redColor);
-  border-right: 1px solid var(--redColor);
+  border-left: 1px solid var(--greenColor);
+  border-right: 1px solid var(--greenColor);
 }
 
 .classes-item .classes-content:hover::before {
@@ -2757,7 +2680,7 @@ Classes Area
 }
 
 .classes-item .classes-content .content span {
-  color: var(--redColor);
+  color: var(--greenColor);
   padding-top: 40px;
 }
 
@@ -2792,7 +2715,7 @@ Classes Area
 }
 
 .classes-item:hover .classes-content h3 a {
-  color: var(--redColor);
+  color: var(--lightGreenColor);
 }
 
 .classes-card {
@@ -2818,7 +2741,7 @@ Classes Area
 }
 
 .classes-card .classes-content span {
-  color: var(--redColor);
+  color: var(--greenColor);
   margin-bottom: 10px;
   display: block;
 }
@@ -2855,7 +2778,7 @@ Classes Area
 }
 
 .classes-card .classes-content .content .classes-btn {
-  color: var(--redColor);
+  color: var(--greenColor);
   -webkit-transition: var(--transition);
   transition: var(--transition);
 }
@@ -2899,7 +2822,7 @@ Classes Area
 }
 
 .classes-card-two span {
-  color: var(--redColor);
+  color: var(--greenColor);
   margin-bottom: 10px;
   display: block;
 }
@@ -2936,7 +2859,7 @@ Classes Area
 }
 
 .classes-card-two .content .classes-btn {
-  color: var(--redColor);
+  color: var(--greenColor);
   -webkit-transition: var(--transition);
   transition: var(--transition);
 }
@@ -2953,7 +2876,7 @@ Classes Area
 }
 
 .classes-card-two:hover h3 a {
-  color: var(--redColor);
+  color: var(--lightGreenColor);
 }
 
 .class-details-content h1, .class-details-content h2, .class-details-content h3, .class-details-content h4, .class-details-content h5, .class-details-content h6 {
@@ -2985,7 +2908,7 @@ Classes Area
 }
 
 .class-details-content a {
-  color: var(--redColor);
+  color: var(--greenColor);
 }
 
 .class-details-content a:hover {
@@ -3043,12 +2966,12 @@ Classes Area
   position: absolute;
   top: 5px;
   left: 0;
-  color: var(--redColor);
+  color: var(--greenColor);
   font-size: 14px;
 }
 
 .class-details-content .class-article-content ul li:hover {
-  color: var(--redColor);
+  color: var(--lightGreenColor);
 }
 
 .class-table {
@@ -3155,7 +3078,7 @@ Team Area
 }
 
 .team-item .team-social li a:hover i {
-  background-color: var(--redColor);
+  background-color: var(--greenColor);
   color: var(--whiteColor);
 }
 
@@ -3321,7 +3244,7 @@ Team Area
 }
 
 .team-card .content .team-social li a:hover i {
-  background-color: var(--redColor);
+  background-color: var(--greenColor);
   color: var(--whiteColor);
 }
 
@@ -3419,7 +3342,7 @@ Timetable Area
   padding: 15px;
   font-size: 20px;
   color: var(--whiteColor);
-  background-color: var(--redColor);
+  background-color: var(--greenColor);
 }
 
 .timetable-table-area table tbody:not(:first-child) {
@@ -3513,7 +3436,7 @@ Timetable Area
 }
 
 .timetable-table-area table tbody td.bg-color:hover {
-  background-color: var(--redColor);
+  background-color: var(--greenColor);
 }
 
 .timetable-table-area table tbody td.bg-color:hover .tbody-content span {
@@ -3615,10 +3538,10 @@ Pricing Area
 	margin: 0 50px;
 }
 .pricing-item {
-  padding: 40px 40px 45px;
-	border: 1px solid var(--greenColor);
-	background-color: var(--whiteColor);
-	height: 18vmax;
+  /*padding: 40px 40px 45px;*/
+	/*border: 1px solid var(--greenColor);*/
+	/*background-color: var(--whiteColor);*/
+	/*height: 18vmax;*/
 }
 
 .pricing-item .pricing-box {
@@ -3641,15 +3564,28 @@ Pricing Area
 	font-size: 3.7vh;
 }
 .pricing-item h3 > a:hover {
-	color: var(--redColor);
+	color: var(--greenColor);
 }
 .pricing-link {
 	margin-bottom: 20px;
 	padding: 25px 30px;
-	background-color: var(--greenColor);
+	background-color: var(--lightGreyColor);
+}
+.pricing-link h3 {
+  font-weight: 300;
+	margin-top: 10px;
+	margin-bottom: 20px;
 }
 .pricing-link a {
-  color: var(--whiteColor);
+  color: var(--blackColor);
+	font-weight: 400;
+}
+.pricing-link a:hover {
+	color: var(--greenColor);
+}
+.pricing-link h3,
+.pricing-link p {
+	min-height: 50px;
 }
 
 .pricing-item h2 sub {
@@ -3678,6 +3614,15 @@ Pricing Area
 .pricing-item .default-btn {
 	width: 100%;
 	margin-top: 30px;
+}
+.classes-area .class-img img {
+	width: 100%;
+}
+.classes-area .class-content {
+	padding: 10px;
+}
+.classes-area .class-content h4 a {
+	font-weight: 400;
 }
 
 /*================================
@@ -3754,8 +3699,8 @@ Testimonials Area
   opacity: 0;
   -webkit-transition: var(--transition);
   transition: var(--transition);
-  border-top: 1px solid var(--redColor);
-  border-bottom: 1px solid var(--redColor);
+  border-top: 1px solid var(--greenColor);
+  border-bottom: 1px solid var(--greenColor);
 }
 
 .testimonials-item-color::after {
@@ -3769,8 +3714,8 @@ Testimonials Area
   opacity: 0;
   -webkit-transition: var(--transition);
   transition: var(--transition);
-  border-left: 1px solid var(--redColor);
-  border-right: 1px solid var(--redColor);
+  border-left: 1px solid var(--greenColor);
+  border-right: 1px solid var(--greenColor);
 }
 
 .testimonials-item-color:hover::before {
@@ -4187,7 +4132,7 @@ Contact Area
 }
 
 .contact-touch-form .form-group.checkbox-option p a {
-  color: var(--redColor);
+  color: var(--greenColor);
 }
 
 .contact-touch-form .form-group.checkbox-option p a:hover {
@@ -4258,14 +4203,17 @@ Contact Area
 }
 
 .contact-touch-form .default-btn:hover {
-  color: var(--redColor);
+  color: var(--greenColor);
 }
 
 .contact-map iframe {
   display: block;
   width: 100%;
-  height: 555px;
+  height: 350px;
   margin-bottom: 30px;
+}
+.contact-area span {
+	font-weight: 400;
 }
 
 .contact-max {
@@ -4274,11 +4222,7 @@ Contact Area
 }
 
 .contact-max-width {
-  padding: 50px 150px 20px 150px;
-}
-
-.contact-form {
-  margin-bottom: 30px;
+  padding: 50px 0 20px 0;
 }
 
 .contact-form h3 {
@@ -4290,7 +4234,7 @@ Contact Area
 }
 
 .contact-form .form-group {
-  margin-bottom: 20px;
+  margin-bottom: 30px;
   position: relative;
 }
 
@@ -4311,7 +4255,7 @@ Contact Area
 }
 
 .contact-form .form-group.checkbox-option p a {
-  color: var(--redColor);
+  color: var(--greenColor);
 }
 
 .contact-form .form-group.checkbox-option p a:hover {
@@ -4319,12 +4263,19 @@ Contact Area
 }
 
 .contact-form .form-group .form-control {
-  height: 50px;
-  color: var(--titleColor);
-  background-color: #F5F5F5;
-  padding: 10px 25px;
-  width: 100%;
-  border-radius: 0;
+	height: 50px;
+	color: var(--titleColor);
+	padding: 10px;
+	width: 100%;
+	font-weight: 300;
+	border-radius: 0;
+}
+.contact-form .form-group input.form-control {
+	border: 0;
+	border-bottom: 1px solid var(--lightGreenColor);
+}
+.contact-form .form-group textarea.form-control {
+	border: 1px solid var(--lightGreenColor);
 }
 
 .contact-form .form-group .form-control::-webkit-input-placeholder {
@@ -4372,7 +4323,7 @@ Contact Area
 }
 
 .contact-form .agree-label label a {
-  color: var(--redColor);
+  color: var(--greenColor);
 }
 
 .contact-form .agree-label label a:hover {
@@ -4400,8 +4351,8 @@ Contact Area
 }
 
 .contact-form .default-btn {
-  border: 0;
-  outline: none;
+	border: 1px solid #000;
+	border-radius: 20px;
 }
 
 .contact-info ul {
@@ -4430,7 +4381,7 @@ Contact Area
   line-height: 67px;
   font-size: 22px;
   color: var(--whiteColor);
-  background-color: var(--redColor);
+  background-color: var(--greenColor);
   border-radius: 50px;
   text-align: center;
   margin-right: 15px;
@@ -4473,7 +4424,7 @@ Contact Area
   left: 0;
   height: 2px;
   width: 80px;
-  background-color: var(--redColor);
+  background-color: var(--greenColor);
   -webkit-transition: var(--transition);
   transition: var(--transition);
 }
@@ -4522,7 +4473,7 @@ Blog Area
   line-height: 50px !important;
   border-radius: 50px !important;
   background-color: transparent !important;
-  color: var(--redColor) !important;
+  color: var(--greenColor) !important;
   -webkit-transition: var(--transition);
   transition: var(--transition);
   border: 1px solid #EEEEEE !important;
@@ -4535,8 +4486,8 @@ Blog Area
 
 .blog-area .owl-nav .owl-prev:hover {
   color: var(--whiteColor) !important;
-  background-color: var(--redColor) !important;
-  border-color: var(--redColor) !important;
+  background-color: var(--greenColor) !important;
+  border-color: var(--greenColor) !important;
 }
 
 .blog-page-area.media .content {
@@ -4564,7 +4515,7 @@ Blog Area
   line-height: 50px !important;
   border-radius: 50px !important;
   background-color: transparent !important;
-  color: var(--redColor) !important;
+  color: var(--greenColor) !important;
   -webkit-transition: var(--transition);
   transition: var(--transition);
   border: 1px solid #EEEEEE !important;
@@ -4577,8 +4528,8 @@ Blog Area
 
 .blog-area .owl-nav .owl-next:hover {
   color: var(--whiteColor) !important;
-  background-color: var(--redColor) !important;
-  border-color: var(--redColor) !important;
+  background-color: var(--greenColor) !important;
+  border-color: var(--greenColor) !important;
 }
 
 .blog-area:hover .owl-nav .owl-prev {
@@ -4649,11 +4600,11 @@ Blog Area
 }
 
 .blog-item .content ul li a:hover {
-  color: var(--redColor);
+  color: var(--greenColor);
 }
 
 .blog-item .content ul li i {
-  color: var(--redColor);
+  color: var(--greenColor);
   margin-right: 5px;
   position: relative;
   top: 3px;
@@ -4717,11 +4668,11 @@ Blog Area
 }
 
 .blog-item-bg .content .default-btn::before {
-  background-color: var(--redColor);
+  background-color: var(--greenColor);
 }
 
 .blog-item-bg:hover .content h3 a {
-  color: var(--redColor);
+  color: var(--greenColor);
 }
 
 .blog-area-bg2 {
@@ -4765,11 +4716,11 @@ Blog Area
 }
 
 .blog-item-color .content .default-btn::before {
-  background-color: var(--redColor);
+  background-color: var(--greenColor);
 }
 
 .blog-item-color:hover .content h3 a {
-  color: var(--redColor);
+  color: var(--greenColor);
 }
 
 .blog-details-content h1, .blog-details-content h2, .blog-details-content h3, .blog-details-content h4, .blog-details-content h5, .blog-details-content h6 {
@@ -4801,7 +4752,7 @@ Blog Area
 }
 
 .blog-details-content span > a {
-  color: var(--redColor);
+  color: var(--greenColor);
 	text-transform: uppercase;
 }
 
@@ -4823,7 +4774,7 @@ Blog Area
 }
 
 .blog-details-content .title {
-  margin-bottom: 20px;
+  margin-bottom: 40px;
   line-height: 1.2;
 }
 
@@ -4833,11 +4784,12 @@ Blog Area
 
 .blog-details-content .blog-preview-img {
   margin-bottom: 30px;
+	text-align: center;
 }
 
 .blog-details-content .tag-list {
   list-style-type: none;
-  margin: 0 0 10px;
+  margin: 0 0 50px;
   padding: 0;
 }
 
@@ -4848,7 +4800,6 @@ Blog Area
   margin-right: 15px;
   position: relative;
   z-index: 1;
-  font-weight: 500;
 }
 
 .blog-details-content .tag-list li:last-child {
@@ -4856,7 +4807,7 @@ Blog Area
 }
 
 .blog-details-content .tag-list li i {
-  color: var(--redColor);
+  color: var(--greenColor);
   font-size: 16px;
   margin-right: 6px;
   position: relative;
@@ -4866,29 +4817,38 @@ Blog Area
 }
 
 .blog-details-content .tag-list li a {
-  color: var(--bodyColor);
+  color: var(--greenColor);
   -webkit-transition: var(--transition);
   transition: var(--transition);
+	border-radius: 20px;
+	padding: 5px;
+	min-width: 100px;
+	text-align: center;
+	position: relative;
+	letter-spacing: .1em;
+	font-size: 14px;
+	border: 1px solid var(--greenColor);
+	outline: none;
 }
 
 .blog-details-content .tag-list li a i {
-  color: var(--redColor);
+  color: var(--greenColor);
   -webkit-transition: var(--transition);
   transition: var(--transition);
 }
 
 .blog-details-content .tag-list li a:hover {
-  color: var(--redColor);
-  border: none;
+  color: var(--whiteColor);
+  background-color: var(--blackColor);
 }
 
-.blog-details-content .tag-list li a:hover i {
-  color: var(--titleColor);
-}
+/*.blog-details-content .tag-list li a:hover i {*/
+  /*color: var(--titleColor);*/
+/*}*/
 
-.blog-details-content .tag-list li:hover {
-  color: var(--redColor);
-}
+/*.blog-details-content .tag-list li:hover {*/
+  /*color: var(--greenColor);*/
+/*}*/
 
 .blog-details-content .tag-list li:hover i {
   color: var(--titleColor);
@@ -4915,7 +4875,7 @@ Blog Area
   left: 0;
   width: 3px;
   height: 100%;
-  background-color: var(--redColor);
+  background-color: var(--greenColor);
 }
 
 .blog-details-content blockquote p {
@@ -4951,12 +4911,12 @@ Blog Area
   position: absolute;
   top: 5px;
   left: 0;
-  color: var(--redColor);
+  color: var(--greenColor);
   font-size: 14px;
 }
 
 .blog-details-content .blog-article-content ul li:hover {
-  color: var(--redColor);
+  color: var(--greenColor);
 }
 
 .blog-details-content .blog-comments-area {
@@ -5029,7 +4989,7 @@ Blog Area
 }
 
 .blog-details-content .comments-wrap .comment-form li a:hover {
-  background-color: var(--redColor);
+  background-color: var(--greenColor);
   color: var(--whiteColor);
   border: none;
 }
@@ -5062,7 +5022,7 @@ Blog Area
 }
 
 .article_category a {
-  color: var(--redColor);
+  color: var(--greenColor);
 	margin-right: 8px;
 	font-size: 15px;
 	text-transform: uppercase;
@@ -5134,7 +5094,7 @@ Blog Area
 }
 
 .search-widget .search-form button:hover {
-  background: var(--redColor);
+  background: var(--greenColor);
 }
 
 .side-bar-widget {
@@ -5194,11 +5154,11 @@ Blog Area
 }
 
 .side-bar-widget .side-bar-categories ul li a:hover {
-  color: var(--redColor);
+  color: var(--greenColor);
 }
 
 .side-bar-widget .side-bar-categories ul li a:hover i {
-  color: var(--redColor);
+  color: var(--greenColor);
 }
 
 .side-bar-widget .widget-popular-post {
@@ -5252,7 +5212,7 @@ Blog Area
 
 .side-bar-widget .widget-popular-post .item .info p {
   font-size: 15px;
-  color: var(--redColor);
+  color: var(--greenColor);
   margin-bottom: 7px;
 }
 
@@ -5270,7 +5230,7 @@ Blog Area
 }
 
 .side-bar-widget .widget-popular-post .item .info .title-text a:hover {
-  color: var(--redColor);
+  color: var(--greenColor);
 }
 
 .side-bar-widget .side-bar-widget-tag {
@@ -5297,13 +5257,13 @@ Blog Area
 
 .side-bar-widget .side-bar-widget-tag li:hover a {
   color: var(--whiteColor);
-  background-color: var(--redColor);
+  background-color: var(--greenColor);
 }
 
 .side-bar-widget .download-btn {
   padding: 12px 26px;
-  color: var(--redColor);
-  border: 1px solid var(--redColor);
+  color: var(--greenColor);
+  border: 1px solid var(--greenColor);
   width: 100%;
   outline: none;
   margin-bottom: 10px;
@@ -5319,17 +5279,17 @@ Blog Area
 }
 
 .side-bar-widget .download-btn.active {
-  background-color: var(--redColor);
+  background-color: var(--greenColor);
   color: var(--whiteColor);
 }
 
 .side-bar-widget .download-btn.active:hover {
   background-color: transparent;
-  color: var(--redColor);
+  color: var(--greenColor);
 }
 
 .side-bar-widget .download-btn:hover {
-  background-color: var(--redColor);
+  background-color: var(--greenColor);
   color: var(--whiteColor);
 }
 
@@ -5378,7 +5338,7 @@ Blog Area
   font-size: 15px;
   text-align: center;
   color: var(--whiteColor);
-  background-color: var(--redColor);
+  background-color: var(--greenColor);
   -webkit-transition: var(--transition);
   transition: var(--transition);
   border-radius: 50px;
@@ -5399,7 +5359,7 @@ Blog Area
 }
 
 .categories-title h3 span {
-  color: var(--redColor);
+  color: var(--greenColor);
   font-size: 22px;
 }
 
@@ -5497,7 +5457,7 @@ Blog Area
   right: 0;
   border: 0;
   border-radius: 5px;
-  background-color: var(--redColor);
+  background-color: var(--greenColor);
   color: var(--whiteColor);
   height: 50px;
   line-height: 53px;
@@ -5563,7 +5523,7 @@ Blog Area
   display: block;
   width: 45px;
   height: 45px;
-  background-color: var(--redColor);
+  background-color: var(--greenColor);
   text-align: center;
   position: relative;
   font-size: 18px;
@@ -5584,7 +5544,7 @@ Blog Area
 }
 
 .product-card .product-img .product-action li a:hover {
-  background-color: var(--redColor);
+  background-color: var(--greenColor);
 }
 
 .product-card .product-img .product-action li:nth-child(1) {
@@ -5637,7 +5597,7 @@ Blog Area
 }
 
 .product-card:hover .title-text a {
-  color: var(--redColor);
+  color: var(--greenColor);
 }
 
 .product-desc h3 {
@@ -5681,12 +5641,12 @@ Blog Area
 
 .product-desc .price .old-price {
   text-decoration: line-through;
-  color: var(--redColor);
+  color: var(--greenColor);
   margin-right: 10px;
 }
 .product-card .product-price > span.old-price {
   text-decoration: line-through;
-  color: var(--redColor);
+  color: var(--greenColor);
   margin-right: 10px;
 }
 
@@ -5742,7 +5702,7 @@ Blog Area
 }
 
 .product-desc .input-counter span:hover {
-  color: var(--redColor);
+  color: var(--greenColor);
 }
 
 .product-desc .input-counter span i {
@@ -5812,7 +5772,7 @@ Blog Area
 }
 
 .product-desc .product-share ul li a i {
-  color: var(--redColor);
+  color: var(--greenColor);
   font-size: 18px;
   line-height: 1;
   position: relative;
@@ -5847,27 +5807,27 @@ Blog Area
 }
 
 .shop-detls-tab .tabs li:focus {
-  background-color: var(--redColor);
+  background-color: var(--greenColor);
   color: var(--whiteColor);
-  border-color: var(--redColor);
+  border-color: var(--greenColor);
 }
 
 .shop-detls-tab .tabs li.active {
-  background-color: var(--redColor);
+  background-color: var(--greenColor);
   color: var(--whiteColor);
-  border-color: var(--redColor);
+  border-color: var(--greenColor);
 }
 
 .shop-detls-tab .tabs li.current {
-  background-color: var(--redColor);
+  background-color: var(--greenColor);
   color: var(--whiteColor);
-  border-color: var(--redColor);
+  border-color: var(--greenColor);
 }
 
 .shop-detls-tab .tabs li:hover {
-  background-color: var(--redColor);
+  background-color: var(--greenColor);
   color: var(--whiteColor);
-  border-color: var(--redColor);
+  border-color: var(--greenColor);
 }
 
 .tab .tabs_item {
@@ -5947,7 +5907,7 @@ Blog Area
   bottom: 0;
   font-size: 14px;
   color: var(--whiteColor);
-  background-color: var(--redColor);
+  background-color: var(--greenColor);
   padding: 7px 15px;
   border-radius: 5px;
 }
@@ -5991,7 +5951,7 @@ Blog Area
 }
 
 .shop-detls-tab-content .shop-review-form .review-comments .review-item .content .content-dtls span {
-  color: var(--redColor);
+  color: var(--greenColor);
   font-size: 14px;
 }
 
@@ -6024,7 +5984,7 @@ Blog Area
 }
 
 .shop-detls-tab-content .shop-review-form .review-comments .review-item .review-report-link:hover {
-  color: var(--redColor);
+  color: var(--greenColor);
 }
 
 .shop-detls-tab-content .shop-review-form .review-form {
@@ -6103,10 +6063,13 @@ Blog Area
 }
 
 .text-red {
-	color: red;
+	color: var(--redColor);
 }
 .text-green {
-	color: green;
+	color: var(--greenColor);
+}
+.text-black {
+	color: var(--blackColor);
 }
 
 /*=================================
@@ -6181,7 +6144,7 @@ Cart Wraps Area
 }
 
 .cart-wraps-area .cart-table table tbody tr td.product-name a:hover {
-  color: var(--redColor) !important;
+  color: var(--greenColor) !important;
 }
 
 .cart-wraps-area .cart-table table tbody tr td.product-subtotal .default-btn i {
@@ -6205,7 +6168,7 @@ Cart Wraps Area
 }
 
 .cart-wraps-area .cart-table table tbody tr td.product-subtotal .remove:hover {
-  color: var(--redColor);
+  color: var(--greenColor);
 }
 
 .cart-wraps-area .cart-table table tbody tr td.product-subtotal span {
@@ -6244,7 +6207,7 @@ Cart Wraps Area
 }
 
 .cart-wraps-area .cart-table table tbody tr td.product-quantity .input-counter span:hover {
-  color: var(--redColor);
+  color: var(--greenColor);
 }
 
 .cart-wraps-area .cart-table table tbody tr td.product-quantity .input-counter span i {
@@ -6299,7 +6262,7 @@ Cart Wraps Area
   outline: none;
   -webkit-box-shadow: none;
           box-shadow: none;
-  border-color: var(--redColor);
+  border-color: var(--greenColor);
 }
 
 .cart-wraps-area .cart-buttons .cart-widget-form-area .cart-widget-form .subscribe-btn {
@@ -6307,7 +6270,7 @@ Cart Wraps Area
   display: inline-block;
   right: 5px;
   top: 5px;
-  background-color: var(--redColor);
+  background-color: var(--greenColor);
   color: var(--whiteColor);
   height: 50px;
   line-height: 52px;
@@ -6389,7 +6352,7 @@ Checkout Area
 }
 
 .checkout-user span {
-  color: var(--redColor);
+  color: var(--greenColor);
 }
 
 .checkout-user span a {
@@ -6397,7 +6360,7 @@ Checkout Area
 }
 
 .checkout-user span a:hover {
-  color: var(--redColor);
+  color: var(--greenColor);
 }
 
 .billing-details h3 {
@@ -6416,7 +6379,7 @@ Checkout Area
 }
 
 .billing-details .form-group label span {
-  color: var(--redColor);
+  color: var(--greenColor);
 }
 
 .billing-details .form-group .form-control {
@@ -6563,7 +6526,7 @@ Checkout Area
   content: '';
   width: 10px;
   height: 10px;
-  background: var(--redColor);
+  background: var(--greenColor);
   position: absolute;
   top: 7px;
   left: 4px;
@@ -6606,7 +6569,7 @@ Checkout Area
   content: '';
   width: 10px;
   height: 10px;
-  background: var(--redColor);
+  background: var(--greenColor);
   position: absolute;
   top: 7px;
   left: 4px;
@@ -6666,7 +6629,7 @@ Checkout Area
 }
 
 .portfolio-item .portfolio-content h3 a:hover {
-  color: var(--redColor);
+  color: var(--greenColor);
 }
 
 .portfolio-item .portfolio-content span {
@@ -6718,7 +6681,7 @@ Checkout Area
 }
 
 .portfolio-details-content a {
-  color: var(--redColor);
+  color: var(--greenColor);
 }
 
 .portfolio-details-content a:hover {
@@ -6771,12 +6734,12 @@ Checkout Area
   position: absolute;
   top: 5px;
   left: 0;
-  color: var(--redColor);
+  color: var(--greenColor);
   font-size: 14px;
 }
 
 .portfolio-details-content .portfolio-details-overview ul li:hover {
-  color: var(--redColor);
+  color: var(--greenColor);
 }
 
 .single-content {
@@ -6788,36 +6751,36 @@ Checkout Area
 }
 
 .single-content h1 {
-  font-size: 32px;
+  font-size: 24px;
 }
 
 .single-content h2 {
-  font-size: 29px;
+  font-size: 21px;
 }
 
 .single-content h3 {
-  font-size: 26px;
+  font-size: 18px;
 }
 
 .single-content h4 {
-  font-size: 23px;
+  font-size: 15px;
 }
 
 .single-content h5 {
-  font-size: 20px;
+  font-size: 12px;
 }
 
 .single-content h6 {
-  font-size: 17px;
+  font-size: 8px;
 }
 
 .single-content a {
-  color: var(--redColor);
+  color: var(--greenColor);
 }
 
 .single-content a:hover {
   color: var(--titleColor);
-  border-bottom: 1px solid var(--redColor);
+  border-bottom: 1px solid var(--greenColor);
 }
 
 .single-content ul, .single-content ol {
@@ -6858,7 +6821,7 @@ Checkout Area
 }
 
 .error-area .error-content h1 span {
-  color: var(--redColor);
+  color: var(--greenColor);
 }
 
 .error-area .error-content h3 {
@@ -6990,7 +6953,7 @@ Coming Soon Area
 }
 
 .coming-soon-area .coming-soon-content .newsletter-form .input-newsletter:focus {
-  border-color: var(--redColor);
+  border-color: var(--greenColor);
 }
 
 .coming-soon-area .coming-soon-content .newsletter-form .default-btn {
@@ -7007,7 +6970,7 @@ Coming Soon Area
   font-weight: 500;
   font-size: 15px;
   cursor: pointer;
-  background-color: var(--redColor);
+  background-color: var(--greenColor);
 }
 
 .coming-soon-area .coming-soon-content .newsletter-form .default-btn::before {
@@ -7049,7 +7012,7 @@ Pagination Area
 }
 
 .pagination-area .page-numbers:hover {
-  background-color: var(--redColor);
+  background-color: var(--greenColor);
   color: var(--whiteColor);
 }
 
@@ -7070,11 +7033,11 @@ Pagination Area
 }
 
 .pagination-area-color .page-numbers:hover {
-  border-color: var(--redColor);
+  border-color: var(--greenColor);
 }
 
 .pagination-area-color .page-numbers.current {
-  border-color: var(--redColor);
+  border-color: var(--greenColor);
 }
 
 .subscribe-area {
@@ -7114,18 +7077,13 @@ Pagination Area
 /*================================
 Footer Area
 ===================================*/
-.footer-area .copyright-area .logo > img {
-	margin:30px 0 10px 0;
-	width:120px;
-}
 .bg-dark-blue {
-  background-color: var(--darkBlueColor);
+  background-color: #000;
 	color: var(--whiteColor);
 }
 .footer-text {
 	text-align: right;
 	color: #fff;
-	font-size: 14px;
   font-weight: 500;
   letter-spacing: 2px;
 }
@@ -7176,7 +7134,7 @@ Footer Area
   display: inline-block;
   right: 10px;
   top: 10px;
-  background-color: var(--redColor);
+  background-color: var(--greenColor);
   color: var(--whiteColor);
   height: 60px;
   line-height: 62px;
@@ -7195,7 +7153,7 @@ Footer Area
 
 .newsletter-area .newsletter-form .subscribe-btn:hover {
   background-color: var(--whiteColor);
-  color: var(--redColor);
+  color: var(--greenColor);
 }
 
 .newsletter-area .newsletter-form .validation-danger {
@@ -7242,10 +7200,10 @@ Footer Area
 }
 
 .copyright-area {
-  padding-bottom: 15px;
+  padding: 20px 0;
 }
 .copyright-area span > a {
-	font-weight: 500;
+	margin-bottom: 10px;
 }
 .footer-area .border-top {
   border-top: 1px solid var(--whiteColor);
@@ -7255,17 +7213,18 @@ Footer Area
   list-style: none;
   margin: 0;
   padding: 0;
-	font-size: smaller;
+	/*font-size: smaller;*/
 	margin-top: 10px;
 }
 
 .copyright-area .copyright-list li {
   display: inline-block;
-  margin-right: 20px;
+  margin-right: 40px;
+	margin-bottom: 20px;
 }
 
 .copyright-area .copyright-list li:last-child {
-  margin-right: 0;
+  /*margin-right: 0;*/
 }
 
 .copyright-area p,
@@ -7274,7 +7233,7 @@ Footer Area
 }
 
 .copyright-area a:hover {
-  color: var(--redColor);
+  color: var(--lightGreenColor);
 }
 
 .copyright-area .copy-right-text p {
@@ -7284,16 +7243,18 @@ Footer Area
 }
 
 .copyright-area .copy-right-text p b {
-  color: var(--redColor);
+  color: var(--greenColor);
   font-weight: 500;
 }
 
-.copyright-area .copy-right-text p a {
-  color: var(--redColor);
+.copyright-area .copy-right-text p a,
+.copyright-area .copy-right-text p span {
+  color: var(--whiteColor);
+	margin-right: 20px;
 }
 
 .copyright-area .copy-right-text p a:hover {
-  color: var(--whiteColor);
+  color: var(--lightGreenColor);
 }
 
 /*=================================
@@ -7310,7 +7271,7 @@ Go Top Area
   font-size: 24px;
   font-weight: bold;
   text-align: center;
-  background: var(--redColor);
+  background: var(--greenColor);
   border-radius: 0;
   width: 45px;
   height: 45px;
@@ -7328,7 +7289,7 @@ Go Top Area
 
 .go-top:hover {
   background-color: rgba(255, 255, 255, 0.1);
-  color: var(--redColor);
+  color: var(--greenColor);
 }
 
 .go-top:hover i {
@@ -7419,7 +7380,7 @@ Preloader CSS
   top: 0;
   width: 51%;
   height: 100%;
-  background-color: var(--redColor);
+  background-color: var(--greenColor);
   z-index: 999;
   -webkit-transform: translateX(0);
           transform: translateX(0);

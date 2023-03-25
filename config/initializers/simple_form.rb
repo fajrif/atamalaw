@@ -99,6 +99,19 @@ SimpleForm.setup do |config|
     end
   end
 
+  config.wrappers :golan, tag: 'div', class: 'form-group', error_class: 'has-error' do |b|
+    b.use :html5
+    b.use :min_max
+    b.use :maxlength
+    b.use :placeholder
+    b.optional :pattern
+    b.optional :readonly
+    b.use :label
+		b.use :input, class: "form-control"
+		b.use :hint,  wrap_with: { tag: 'span', class: 'help-block' }
+		b.use :error, wrap_with: { tag: 'span', class: 'help-block has-error' }
+  end
+
   # The default wrapper to be used by the FormBuilder.
   config.default_wrapper = :bootstrap
 

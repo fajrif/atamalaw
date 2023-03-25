@@ -1,91 +1,36 @@
 <!-- Footer Area -->
 <div class="footer-area bg-dark-blue">
-		<div class="copyright-area">
+		<div class="copyright-area" style="padding-bottom:0;">
 				<div class="container">
-						<div class="row">
-								<div class="col-md-6 logo">
-									<%= image_tag('logo.png') %>
-								</div>
-						</div>
-				</div>
-		</div>
-
-		<div class="copyright-area d-none d-md-block">
-				<div class="container">
-						<div class="row border-top mb-20">
-								<div class="col-lg-2 col-md-2">
-									<span class="footer-text">INDUSTRIES</span>
-								</div>
-								<div class="col-lg-10 col-md-10">
-									<p><%= raw(@industries.map{ |i| raw(link_to(i.name, industry_path(i))) }.join(' / ')) %></p>
-								</div>
-						</div>
-						<div class="row">
-								<div class="col-lg-2 col-md-2">
-									<span class="footer-text">PRACTICE AREAS</span>
-								</div>
-								<div class="col-lg-10 col-md-10">
-									<p><%= raw(@services.map{ |s| raw(link_to(s.name, service_path(s))) }.join(' / ')) %></p>
-								</div>
-						</div>
-				</div>
-		</div>
-
-		<div class="copyright-area address">
-				<div class="container">
-						<div class="row border-top">
-								<div class="col-lg-2 col-sm-2">
-									<span class="footer-text">JAKARTA</span>
-								</div>
-								<div class="col-lg-2 col-sm-4 mb-20">
-									<p><%= raw configatron.company_address_jakarta %></p>
-								</div>
-								<div class="col-lg-1 col-sm-1 text-start text-md-end">
-									<span class="footer-text">BALI</span>
-								</div>
-								<div class="col-lg-3 col-sm-5 mb-20">
-									<p><%= raw configatron.company_address_bali %></p>
-								</div>
-								<div class="col-lg-1 col-sm-2 text-start text-md-end">
-									<span class="footer-text">SINGAPORE</span>
-								</div>
-								<div class="col-lg-3 col-sm-10 mb-20">
-									<p><%= raw configatron.company_address_singapore %></p>
-								</div>
-						</div>
-				</div>
-		</div>
-
-		<div class="copyright-area">
-				<div class="container">
-						<div class="row border-top">
-								<div class="col-lg-2 col-md-2">
-									<span class="footer-text">EMAIL</span>
-								</div>
-								<div class="col-lg-2 col-md-3">
-									<span><a href="mailto:<%= configatron.company_info_email %>"><%= configatron.company_info_email %></a></span><br class="d-md-block"/>
-									<span><a href="mailto:<%= configatron.company_admin_email %>"><%= configatron.company_admin_email %></a></span>
-								</div>
-								<div class="col-lg-1 col-md-2 text-md-end">
-									<span class="footer-text">PHONE</span>
-								</div>
-								<div class="col-lg-2 col-md-3">
-									<span><a href="tel:<%= configatron.company_phone %>"><%= configatron.company_phone %></a></span>
-								</div>
-								<div class="col-lg-2 offset-lg-3 col-md-2 text-center text-md-end">
-									<ul class="newsletter-social">
-										<li>
-											<a href="<%= configatron.social_linkedin_url %>" target="_blank">
-												<i class='flaticon-linkedin'></i>
-											</a>
+						<div class="row align-items-center">
+							<div class="col-lg-1 col-sm-1 text-center">
+								<span class="footer-text">Links</span>
+							</div>
+							<div class="col-lg-3 col-md-3">
+									<ul class="copyright-list">
+										<li class="mr-60">
+											<a href="<%= about_path %>">About</a>
 										</li>
 										<li>
-											<a href="<%= configatron.social_instagram_url %>" target="_blank">
-												<i class='flaticon-instagram'></i>
-											</a>
+											<a href="<%= insights_path %>">Insights</a>
+										</li>
+										<li>
+											<a href="<%= team_path %>">People</a>
+										</li>
+										<li>
+											<a href="<%= main_services_path %>">Services</a>
+										</li>
+										<li>
+											<a href="<%= contact_path %>">Contact</a>
+										</li>
+										<li>
+											<a href="<%= partners_path %>">Partners</a>
 										</li>
 									</ul>
-								</div>
+							</div>
+							<div class="col-md-8 logo text-center text-md-end">
+								<%= image_tag('logo-footer.png') %>
+							</div>
 						</div>
 				</div>
 		</div>
@@ -93,9 +38,13 @@
 		<div class="copyright-area">
 				<div class="container">
 						<div class="row border-top">
-								<div class="col-md-12">
+								<div class="col-12 text-end">
 										<div class="copy-right-text">
-												<p>© 2022 by Atama Law</p>
+											<p>
+												<span>© 2023 Atama Law</span>
+												<a href="<%= privacy_path %>">Privacy Policy</a>
+												<a href="<%= terms_path %>" style="margin-right:0;">Terms and Conditions</a>
+											</p>
 										</div>
 								</div>
 						</div>

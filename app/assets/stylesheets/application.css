@@ -41,11 +41,14 @@
 
 /* responsive */
 @media only screen and (max-width: 767px) {
+	.navbar-area .mobile-responsive-nav .logo a > img {
+		content: url('logo2.png') !important;
+	}
 	.banner-bg {
 			padding-top: 270px;
 	}
 	.copyright-area .copyright-list {
-		margin: 10px 0 0;
+		margin: 20px 0 0;
 	}
 	.newsletter-area .section-title {
 		margin-bottom: 0;
@@ -108,7 +111,7 @@
 	}
 	.mobile-responsive-nav .mean-container a.meanmenu-reveal {
 			width: 25px;
-			padding-top: 20px;
+			padding-top: 18px;
 			color: var(--greenColor);
 	}
 	.mobile-responsive-nav .mean-container a.meanmenu-reveal span {

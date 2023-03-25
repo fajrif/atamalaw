@@ -1,9 +1,8 @@
 class EventsController < ApplicationController
+	before_action :set_inner_banner
 
   def index
-		criteria = Event.all
-    @events = criteria.page(params[:page]).per(12)
-		@meta_title = "GHP Law Firm | News & Publications"
+    @events = Event.all.page(params[:page]).per(6)
 
     respond_to do |format|
       format.html # index.html.erb
@@ -13,9 +12,13 @@ class EventsController < ApplicationController
 
   def show
 		@event = Event.where(:slug => params[:id]).try(:first)
-		doc = Nokogiri::HTML(@event.description)
-		@link = doc.css("a").first[:href]
-		@meta_title = "GHP Law Firm News & Publications | #{@event.try(:title)}"
+		@news = Event.first(3)
   end
+
+	protected
+
+	def set_inner_banner
+		@inner_banner = true
+	end
 
 end

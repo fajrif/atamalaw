@@ -1,4 +1,5 @@
 class HomeController < ApplicationController
+	before_action :set_inner_banner, only: [:about, :terms, :privacy, :partners]
 
   def index
 		# get public home
@@ -7,16 +8,23 @@ class HomeController < ApplicationController
 
   def about
 		# get public about
-		@meta_title = "About GHP Law Firm | Precise & Personalised"
-		@meta_desc = "Since the firm started in 2016, Guido Hidayanto & Partners (GHP) has been focused on building one of the only few truly full-service law firms in Indonesia."
   end
 
-  def careers
+  def terms
 		# get public careers
-		@meta_title = "Careers at GHP Law Firm | Precise & Personalised"
   end
 
-  def thank_you
-		# get public thank_you
+  def privacy
+		# get public careers
   end
+
+  def partners
+		# get public careers
+  end
+
+	protected
+
+	def set_inner_banner
+		@inner_banner = true
+	end
 end

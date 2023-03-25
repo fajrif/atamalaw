@@ -1,29 +1,27 @@
-<div class="news-area ptb-70">
+<div class="news-area pb-70">
 		<div class="container">
-				<div class="section-title text-center text-md-start">
-						<h2>PUBLICATIONS</h2>
-						<p>
-							GHP Law Firm Event, News and Legal Updates
-						</p>
+				<div class="row">
+					<div class="col-md-6 section-title text-center text-md-start">
+						<h2>Insights</h2>
+					</div>
+					<div class="col-md-6 section-title text-center text-md-end">
+						<a href="<%= insights_path %>" class="underline">View All Insights</a>
+					</div>
 				</div>
-				<div class="row pt-20 mb-20">
+				<div class="row pt-50">
 					<% @news.each do |event| %>
 						<div class="col-lg-4 col-md-6 col-12">
 								<div class="pricing-item">
-										<span><%= event.created_at.strftime("%a, %d.%m.%Y") %></span>
-										<span style="float:right;">GHP Newsflash</span>
-										<h3><%= link_to event.title, get_news_path(event) %></h3>
+									<%= image_tag(event.image_url(:thumb)) unless event.image_url.nil? %>
 								</div>
 								<div class="pricing-link">
-									<a class="underline" href="<%= get_news_path(event) %>">Read More</a>
+									<span><%= event.created_at.strftime("%d.%m.%Y") %></span>
+									<h3><%= link_to event.title, get_insight_path(event) %></h3>
+									<p><%= truncate_paragraph(event.headline, 80) %></p>
+									<a class="underline" href="<%= get_insight_path(event) %>">Read More</a>
 								</div>
 						</div>
 					<% end %>
-				</div>
-				<div class="row">
-					<div class="col-lg-6 text-center text-md-start">
-						<a href="<%= news_path %>" class="default-btn">See Our Publications</a>
-					</div>
 				</div>
 		</div>
 </div>

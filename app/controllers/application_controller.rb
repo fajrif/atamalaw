@@ -18,8 +18,6 @@ class ApplicationController < ActionController::Base
   end
 
   def set_variables
-		@industries = Industry.unscoped.alphabetically
 		@services = Service.unscoped.alphabetically
-		@contact = Contact.new
   end
 end

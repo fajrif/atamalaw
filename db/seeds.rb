@@ -311,8 +311,8 @@ a.save!
 # Insights
 Event.delete_all
 9.times do
-	e = Event.new(title: FFaker::Book.unique.title)
-	e.headline = FFaker::Lorem.sentence
+	e = Event.new(title: FFaker::Lorem.sentence)
+	e.headline = FFaker::Lorem.paragraphs(rand(5)+2).join(" ")
 	e.description = FFaker::Lorem.paragraphs(rand(5)+2).join(" ")
 	e.image = Rails.root.join("test/fixtures/files/events/pic#{rand(3)+1}.png").open
 	e.save!
