@@ -2258,6 +2258,17 @@ Features Area
 /*================================
 About Area
 ===================================*/
+.container.border-bottom-green {
+	border-bottom: 1px solid var(--lightGreenColor);
+	padding-bottom: 20px;
+}
+.container.border-top-green {
+	border-top: 1px solid var(--lightGreenColor);
+	padding-top: 70px;
+}
+.border-bottom-white {
+	border-bottom: 1px solid var(--whiteColor);
+}
 .about-img {
   display: -webkit-box;
   display: -ms-flexbox;
@@ -2469,9 +2480,8 @@ About Area
   position: absolute;
   /*height: 5px;*/
   border-top: 2px solid var(--greenColor);
-  top: 0;
-  /*width: 400px;*/
-  width: 200px;
+  top: 10%;
+  width: 400px;
 	margin-top: 15px;
 }
 .about-area .section-title span.title:before {
@@ -3624,6 +3634,24 @@ Pricing Area
 }
 .classes-area .class-content h4 a {
 	font-weight: 400;
+}
+
+.team-area {
+	background-color: var(--blackColor);
+}
+.team-area .pricing-link {
+	padding: 10px 0;
+	background-color: transparent;
+}
+.team-area .pricing-link a,
+.team-area .pricing-link span {
+	color: var(--whiteColor);
+}
+.team-area .team-profile p {
+	color: var(--whiteColor);
+}
+.team-area .img-team {
+	width: 100%;
 }
 
 /*================================

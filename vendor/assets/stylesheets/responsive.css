@@ -1282,6 +1282,13 @@
 		margin-right: 0;
 	}
 }
+@media only screen and (min-width: 767px) {
+	.navbar-area .desktop-nav .container,
+	.navbar-area .mobile-responsive-nav .container {
+		padding-left: 0;
+		padding-right: 0;
+	}
+}
 
 @media only screen and (min-width: 576px) and (max-width: 767px) {
   .container-fluid {
@@ -1413,6 +1420,10 @@
   .float-end {
     float: left !important;
   }
+	.about-area .section-title span.title:before,
+	.about-area .section-title span.title:after {
+		width: 200px;
+	}
   .optional-item-cart {
     font-size: 17px;
     padding-right: 5px;
