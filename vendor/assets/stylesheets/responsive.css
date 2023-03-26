@@ -517,7 +517,7 @@
 	.features-area .pricing-link a {
     color: var(--whiteColor);
     font-weight: 500;
-    font-size: larger;
+    /*font-size: larger;*/
 	}
   /* Inner Banner CSS End */
   /* About Area CSS */
@@ -772,7 +772,7 @@
 	}
 	.features-area .pricing-link {
 		position: absolute;
-    top: 50%;
+    top: 30%;
     left: 20px;
 		background-color: unset;
 		max-width: 80%;
