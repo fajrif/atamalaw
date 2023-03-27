@@ -1261,11 +1261,11 @@ Main Banner Area
 .banner-bg {
   background-image: url(banner.png);
   background-size: cover;
-  background-position: center center;
+  background-position: center top;
   background-repeat: no-repeat;
   position: relative;
   z-index: 1;
-	padding: 300px 0 120px 0;
+	padding: 300px 0 180px 0;
   overflow: hidden;
 }
 
