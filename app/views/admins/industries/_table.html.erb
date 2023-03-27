@@ -4,19 +4,19 @@
   <thead>
     <tr>
       <th>No</th>
+      <th>Image</th>
       <th>Name</th>
       <th>Headline</th>
-      <th>Key Attorneys</th>
       <th></th>
     </tr>
   </thead>
   <tbody>
     <% for industry in @industries %>
       <tr>
-				<td><%= industry.order_no %></td>
+				<td><%= industry.order_no || industry.id %></td>
+				<td><%= image_tag industry.image_url(:thumb), style: "width:200px;" if industry.image %></td>
 				<td><%= link_to industry.name, admins_industry_path(industry) %></td>
-				<td><%= industry.headline %></td>
-				<td><%= industry.attorneys.count %></td>
+				<td><%= truncate_paragraph(industry.headline, 150) %></td>
         <td class="actions">
 					<%= link_to admins_industry_path(industry), "data-toggle" => "tooltip", :title => "Edit" do %>
 						<i class="fa fa-pencil"></i>

@@ -124,6 +124,7 @@ s.save!
 # Other Services
 Industry.delete_all
 i = Industry.new(:name => "Acquisitions and operations of private and commercial jets")
+i.caption = "small, medium, medium-large and large jets"
 i.headline = "The acquisition and operation of private and commercial airplanes necessitates a thorough grasp of the industry's legal and business aspects. Our business combines knowledge in both sectors to provide our customers a comprehensive variety of services and assistance to help them make informed decisions and accomplish their objectives in this dynamic and exciting industry."
 i.description = %q{
 <p>We help clients purchase private and commercial planes by drafting purchase agreements, conducting due diligence, and navigating complicated regulatory procedures.</p>
@@ -133,6 +134,7 @@ i.image = Rails.root.join("test/fixtures/files/industries/private_jets.png").ope
 i.save!
 
 i = Industry.new(:name => "Enterprise and Domestic Supports")
+i.caption = "including Micro, Small and Medium Enterprises, and State-Owned Enterprises"
 i.headline = "Our firm provides full legal support for enterprise and domestic business ventures of all sizes, from micro-businesses to state-owned enterprises. We understand the difficulties and complexity of doing business in today's fast-paced global environment, and our experienced team is committed to assisting our customers in reaching their goals."
 i.description = %q{
 <p>Our focus on micro, small, and medium-sized companies (MSMEs) reflect our dedication to assisting local businesses in developing and growing. We understand the unique challenges that small businesses encounter and provide legal representation to assist them in overcoming barriers and achieving their business goals. We also give legal counsel to state-owned firms, ensuring that they follow all required requirements while increasing operational efficiency and profitability.</p>

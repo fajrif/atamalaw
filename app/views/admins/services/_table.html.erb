@@ -4,19 +4,19 @@
   <thead>
     <tr>
       <th>No</th>
+      <th>Image</th>
       <th>Name</th>
       <th>Headline</th>
-      <th>Key Attorneys</th>
       <th></th>
     </tr>
   </thead>
   <tbody>
     <% for service in @services %>
       <tr>
-				<td><%= service.order_no %></td>
+				<td><%= service.order_no || service.id %></td>
+				<td><%= image_tag service.image_url(:thumb), style: "width:200px;" if service.image %></td>
 				<td><%= link_to service.name, admins_service_path(service) %></td>
-				<td><%= service.headline %></td>
-				<td><%= service.attorneys.count %></td>
+				<td><%= truncate_paragraph(service.headline, 150) %></td>
         <td class="actions">
 					<%= link_to admins_service_path(service), "data-toggle" => "tooltip", :title => "Edit" do %>
 						<i class="fa fa-pencil"></i>
