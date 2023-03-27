@@ -3,7 +3,6 @@ class ApplicationController < ActionController::Base
   # For APIs, you may want to use :null_session instead.
   protect_from_forgery with: :exception
 	layout :layout_by_resource
-	before_action :set_variables
 
   protected
 
@@ -17,7 +16,4 @@ class ApplicationController < ActionController::Base
     end
   end
 
-  def set_variables
-		@services = Service.unscoped.alphabetically
-  end
 end
