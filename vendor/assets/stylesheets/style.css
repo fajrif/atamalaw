@@ -2502,6 +2502,11 @@ About Area
 	font-weight: 400;
 	line-height: 1.2;
 }
+.about-area .section-title span.title-caption {
+	font-size: 18px;
+	font-weight: 300;
+	margin-top: 10px;
+}
 .about-area .section-headline h3,
 .about-area .section-title span {
 	color: var(--greenColor);
@@ -4380,7 +4385,7 @@ Contact Area
 }
 
 .contact-form .default-btn {
-	border: 1px solid #000;
+	border: 1px solid var(--greenColor);
 	border-radius: 20px;
 }
 
