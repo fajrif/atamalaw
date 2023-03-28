@@ -34,7 +34,7 @@ class Admins::AttorneysController < Admins::BaseController
 
   def update
 		@attorney = Attorney.friendly.find(params[:id])
-    if @attorney.update_attributes(params_attorney)
+    if @attorney.update(params_attorney)
       redirect_to admins_attorney_path(@attorney), :notice  => "Successfully updated attorney."
     else
       render :action => 'edit'

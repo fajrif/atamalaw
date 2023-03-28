@@ -26,8 +26,8 @@ This files table contents are outlined below>>>>>
 Default CSS
 =================================================*/
 :root {
-  --headerFonts: 'Noto Sans', sans-serif;
-  --bodyFonts: 'Noto Sans', sans-serif;
+  --headerFonts: 'Noto Serif', sans-serif;
+  --bodyFonts: 'Lato', sans-serif;
   --redColor: #DA1D25;
   --titleColor: #000000;
   --bodyColor: #000;
@@ -37,7 +37,7 @@ Default CSS
   --lightGreyColor: #EFEFEF;
   --darkBlueColor: #222d3f;
   --blackColor: #000;
-  --fontSize: 16px;
+  --fontSize: 18px;
   --transition: .5s;
 }
 
@@ -94,7 +94,7 @@ h3 {
   font-size: 20px;
 }
 h4 {
-  font-size: 1rem;
+  font-size: 1.1rem;
 }
 
 .d-table {
@@ -2269,6 +2269,10 @@ About Area
 .border-bottom-white {
 	border-bottom: 1px solid var(--whiteColor);
 }
+.border-top-dark-green {
+	border-top: 2px solid var(--greenColor);
+	padding-top: 70px;
+}
 .about-img {
   display: -webkit-box;
   display: -ms-flexbox;
@@ -2530,6 +2534,9 @@ Classes Area
 .classes-area {
   position: relative;
   overflow: hidden;
+}
+.classes-area.services-homepage .class-img img {
+	box-shadow: 2px 3px 5px rgb(130 130 130 / 70%);
 }
 
 .owl-theme .owl-nav [class*=owl-]:hover {
@@ -3583,7 +3590,6 @@ Pricing Area
 	color: var(--greenColor);
 }
 .pricing-link {
-	margin-bottom: 20px;
 	padding: 25px 30px;
 	background-color: var(--lightGreyColor);
 }
@@ -3639,6 +3645,7 @@ Pricing Area
 }
 .classes-area .class-content h4 a {
 	font-weight: 400;
+	font-family: var(--bodyFonts);
 }
 
 .team-area {
@@ -7120,6 +7127,8 @@ Footer Area
 	color: #fff;
   font-weight: 500;
   letter-spacing: 2px;
+	font-family: var(--headerFonts);
+	font-size: larger;
 }
 
 .footer-menu > li:not(:last-child):after {

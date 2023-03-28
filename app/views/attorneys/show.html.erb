@@ -9,17 +9,29 @@
 					</div>
 				</div>
 				<div class="row pt-70 mb-20">
-					<div class="col-md-4 col-12 mb-40">
+					<div class="col-md-4 offset-md-1 col-12 mb-40">
 						<%= image_tag(@attorney.image_url(:large)) %>
 						<div class="pricing-link">
-							<%= link_to @attorney.name, get_team_path(@attorney), style: "font-size:x-large;" %><br/>
+							<h3><%= @attorney.name %></h3>
 							<span><%= @attorney.title %></span><br/>
-							<span><%= @attorney.email %></span>
+							<a href="mailto:<%= @attorney.email %>"><%= @attorney.email %></a>
 						</div>
 					</div>
-					<div class="col-md-7 offset-md-1 col-12 mb-40 team-profile">
+					<div class="col-md-5 offset-md-1 col-12 mb-40 team-profile">
 						<%= raw @attorney.profile %>
 					</div>
 				</div>
 		</div>
 </div>
+<style>
+	.pricing-link a {
+		font-weight: 300;
+	}
+	.pricing-link h3 {
+		font-family: 'Lato';
+		font-weight: 400;
+		color: white;
+    min-height: unset;
+		margin-bottom: 10px;
+	}
+</style>

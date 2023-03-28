@@ -250,6 +250,9 @@
 	.blog-details-content .description {
 		margin: 10px !important;
 	}
+	.container.border-top-dark-green {
+		padding-top: 30px;
+	}
 	.featured-area {
 		background-color: #f9f9f9;
     background-image: url(t5-treadmill.jpg);
@@ -515,9 +518,7 @@
 		margin-bottom: 20px;
   }
 	.features-area .pricing-link a {
-    color: var(--whiteColor);
     font-weight: 500;
-    /*font-size: larger;*/
 	}
   /* Inner Banner CSS End */
   /* About Area CSS */
@@ -770,13 +771,13 @@
 	.features-area .col-12.mb-40 {
 		position: relative;
 	}
-	.features-area .pricing-link {
-		position: absolute;
-    top: 30%;
-    left: 20px;
-		background-color: unset;
-		max-width: 80%;
-	}
+	/*.features-area .pricing-link {*/
+		/*position: absolute;*/
+    /*top: 30%;*/
+    /*left: 20px;*/
+		/*background-color: unset;*/
+		/*max-width: 80%;*/
+	/*}*/
 	.features-area .pricing-link > .underline {
 		font-size: 18px;
     font-weight: 400;
