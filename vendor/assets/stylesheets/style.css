@@ -2260,11 +2260,11 @@ About Area
 ===================================*/
 .container.border-bottom-green {
 	border-bottom: 1px solid var(--lightGreenColor);
-	padding-bottom: 20px;
+	padding-bottom: 50px;
 }
 .container.border-top-green {
 	border-top: 1px solid var(--lightGreenColor);
-	padding-top: 70px;
+	padding-top: 50px;
 }
 .border-bottom-white {
 	border-bottom: 1px solid var(--whiteColor);
