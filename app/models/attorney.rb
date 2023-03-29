@@ -5,6 +5,8 @@ class Attorney < ApplicationRecord
 
 	mount_uploader :image, PhotoUploader
 
+	default_scope { order(order_no: :asc) }
+
 	has_many :specialities
 	has_many :services, through: :specialities
 

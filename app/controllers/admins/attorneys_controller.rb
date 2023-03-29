@@ -64,6 +64,6 @@ class Admins::AttorneysController < Admins::BaseController
   private
 
   def params_attorney
-    params.require(:attorney).permit(:crop_x, :crop_y, :crop_w, :crop_h, :name, :email, :phone, :profile, :educations, :experiences, :image, :title, :gender, :location, :linkedin, :service_ids => [], :industry_ids => [])
+    params.require(:attorney).permit(:crop_x, :crop_y, :crop_w, :crop_h, :order_no, :name, :email, :phone, :profile, :educations, :experiences, :image, :title, :gender, :location, :linkedin, :service_ids => [], :industry_ids => [])
   end
 end

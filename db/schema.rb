@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema.define(version: 2023_03_23_053635) do
+ActiveRecord::Schema.define(version: 2023_03_29_034744) do
 
   create_table "active_storage_attachments", force: :cascade do |t|
     t.string "name", null: false
@@ -77,6 +77,7 @@ ActiveRecord::Schema.define(version: 2023_03_23_053635) do
     t.integer "gender"
     t.string "linkedin"
     t.string "location", default: "Jakarta"
+    t.integer "order_no", default: 0
     t.index ["email"], name: "index_attorneys_on_email", unique: true
     t.index ["name"], name: "index_attorneys_on_name"
     t.index ["slug"], name: "index_attorneys_on_slug", unique: true

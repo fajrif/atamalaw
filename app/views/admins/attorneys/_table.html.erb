@@ -3,7 +3,7 @@
 <table class="table display product-overview mb-30">
   <thead>
     <tr>
-      <th>ID</th>
+      <th>No</th>
       <th>Image</th>
       <th>Name</th>
       <th>Title</th>
@@ -15,7 +15,7 @@
   <tbody>
     <% for attorney in @attorneys %>
       <tr>
-				<td><%= attorney.id %></td>
+				<td><%= attorney.order_no || attorney.id %></td>
 				<td><%= image_tag attorney.image_url(:thumb) if attorney.image %></td>
 				<td><%= link_to attorney.name, admins_attorney_path(attorney) %></td>
 				<td><%= attorney.title %></td>
