@@ -29,6 +29,10 @@
 											<%= f.input :description, as: :text, label: "Inquiry", input_html: { rows: 10 } %>
 										</div>
 										<div class="col-lg-12 col-md-12">
+											<%= flash[:recaptcha_error] %>
+											<%= recaptcha_tags %>
+										</div>
+										<div class="col-lg-12 col-md-12 pt-20">
 												<button type="submit" class="default-btn">
 														Send Message
 												</button>

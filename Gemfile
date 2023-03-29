@@ -35,6 +35,7 @@ gem 'jquery-ui-rails'
 gem 'devise'
 
 # Others
+gem 'recaptcha'
 gem 'configatron'
 gem 'simple_form'
 gem 'rmagick'

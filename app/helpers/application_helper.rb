@@ -72,6 +72,7 @@ module ApplicationHelper
 		controller.controller_name == "attorneys" ||
 		controller.controller_name == "industries" ||
 		controller.controller_name == "services" ||
+		controller.controller_name == "contacts" ||
 		controller.controller_name == "events"
   end
 

@@ -16,6 +16,7 @@ Rails.application.routes.draw do
     resources :events
     resources :industries
     resources :services
+    resources :contacts, only: [:index, :show, :destroy]
   end
 
   resource :contact, :only => [:show, :create]

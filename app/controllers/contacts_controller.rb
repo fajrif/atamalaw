@@ -7,7 +7,7 @@ class ContactsController < ApplicationController
 
   def create
     @contact = Contact.new(params_contact)
-    if @contact.save
+		if verify_recaptcha(model: @contact) && @contact.save
 			# AdminMailer.contact_notification(@contact.id)
 			flash[:notice] = "Thank you for contacting us, we will assist your inquiry soon!"
       redirect_to contact_path
