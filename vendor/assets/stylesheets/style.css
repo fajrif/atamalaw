@@ -2255,11 +2255,16 @@ Features Area
   opacity: 0;
 }
 
+.services-homepage a.service-img,
 .features-area a.service-img {
 	background: linear-gradient(to right, var(--lightGreenColor), var(--greenColor));
 }
+.services-homepage a.service-img,
 .features-area a.service-img > img {
 	padding: 3px;
+}
+.features-area a.service-img:hover > img{
+	filter: none;
 }
 .features-area a.service-img > img {
 	filter: grayscale(1) brightness(1.5);
@@ -2545,8 +2550,10 @@ Classes Area
   position: relative;
   overflow: hidden;
 }
+.classes-area.services-homepage .class-img a,
 .classes-area.services-homepage .class-img img {
-	box-shadow: 2px 3px 5px rgb(130 130 130 / 70%);
+	width:100%;
+	/*box-shadow: 2px 3px 5px rgb(130 130 130 / 70%);*/
 }
 
 .owl-theme .owl-nav [class*=owl-]:hover {

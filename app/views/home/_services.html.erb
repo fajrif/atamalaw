@@ -9,17 +9,21 @@
 					</div>
 				</div>
 				<div class="row pt-20">
-						<div class="col-lg-6 col-md-6 col-12">
+						<div class="col-lg-6 col-md-6 col-12 pr-30">
 							<div class="class-img">
-								<%= image_tag("main-services.png") %>
+								<a href="<%= main_services_path %>" class="service-img">
+									<%= image_tag("main-services.png") %>
+								</a>
 							</div>
 							<div class="class-content">
 								<h4><%= link_to "Main Services", main_services_path %></h4>
 							</div>
 						</div>
-						<div class="col-lg-6 col-md-6 col-12">
+						<div class="col-lg-6 col-md-6 col-12 pl-30">
 							<div class="class-img">
-								<%= image_tag("other-services.png") %>
+								<a href="<%= other_services_path %>" class="service-img">
+									<%= image_tag("other-services.png") %>
+								</a>
 							</div>
 							<div class="class-content">
 								<h4><%= link_to "Other Services", other_services_path %></h4>
