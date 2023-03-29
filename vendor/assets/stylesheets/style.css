@@ -2255,6 +2255,16 @@ Features Area
   opacity: 0;
 }
 
+.features-area a.service-img {
+	background: linear-gradient(to right, var(--lightGreenColor), var(--greenColor));
+}
+.features-area a.service-img > img {
+	padding: 3px;
+}
+.features-area a.service-img > img {
+	filter: grayscale(1) brightness(1.5);
+}
+
 /*================================
 About Area
 ===================================*/
