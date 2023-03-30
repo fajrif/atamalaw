@@ -81,4 +81,7 @@ module ApplicationHelper
 		controller.controller_name == "industries" && controller.action_name == "show"
   end
 
+  def is_home_page?
+		controller.controller_name == "home" && controller.action_name == "index"
+  end
 end

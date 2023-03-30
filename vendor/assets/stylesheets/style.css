@@ -443,7 +443,7 @@ Navbar Area
 }
 .navbar-area:not(.is-sticky) .desktop-nav .navbar:not(.navbar-dark) .navbar-nav .nav-item a.nav-parent,
 .navbar-area:not(.is-sticky) .others-options .optional-item a {
-  color: var(--whiteColor);
+  color: #fff;
 }
 .navbar-area.is-sticky a.navbar-brand > img {
   content: url('logo2.png') !important;
