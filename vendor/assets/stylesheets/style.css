@@ -286,6 +286,18 @@ img {
 	background: var(--greenColor);
 }
 
+.navbar-area .underline:after {
+	background: none;
+}
+
+.navbar-area .underline:hover:after {
+	background: var(--lightGreenColor);
+}
+
+.team-area .underline:hover:after {
+	background: var(--whiteColor);
+}
+
 .top-header {
   padding: 15px 0;
   position: relative;
@@ -3679,6 +3691,9 @@ Pricing Area
 .team-area .pricing-link a,
 .team-area .pricing-link span {
 	color: var(--whiteColor);
+}
+.team-area .pricing-link a {
+	margin-bottom: 5px;
 }
 .team-area .team-profile p {
 	color: var(--whiteColor);

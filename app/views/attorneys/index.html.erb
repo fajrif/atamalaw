@@ -20,7 +20,7 @@
 								<%= image_tag(a.image_url(:thumb)) %>
 							<% end %>
 							<div class="pricing-link">
-								<%= link_to a.name, get_team_path(a) %><br/>
+								<%= link_to a.name, get_team_path(a), class: "underline" %><br/>
 								<span><%= a.title %></span>
 							</div>
 						</div>
