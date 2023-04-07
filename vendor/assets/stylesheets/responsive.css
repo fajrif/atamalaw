@@ -1271,7 +1271,7 @@
   }
 	.copyright-area .copy-right-text p a,
 	.copyright-area .copy-right-text p span {
-		margin-right: 10px;
+		margin-right: 0;
 	}
   .copyright-area .copy-right-text {
     float: none;
