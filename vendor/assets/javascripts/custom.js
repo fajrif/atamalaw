@@ -18,8 +18,8 @@
 
 	// Preloader
 	$(window).on("load", function() {
-			var preLoder = $(".loader-wrapper");
-      preLoder.delay(700).fadeOut(500);
+			var preLoder = $(".preloader");
+      preLoder.delay(100).fadeOut(500);
 			$("body").addClass("loaded");
 	});
 
