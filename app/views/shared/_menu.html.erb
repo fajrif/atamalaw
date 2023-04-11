@@ -3,7 +3,7 @@
 	<div class="container">
 		<nav class="navbar <%= 'navbar-dark' if @inner_banner %> navbar-expand-md navbar-light">
 			<%= link_to root_path, :class => "navbar-brand" do %>
-				<%= image_tag((@inner_banner == true ? 'logo2.png' : (is_home_page? ? 'logo2.png' : 'logo.png')), style: "width:200px;") %>
+				<%= image_tag((@inner_banner == true ? 'logo2.png' : (is_home_page? ? 'logo2.png' : 'logo.png'))) %>
 			<% end %>
 
 			<div class="collapse navbar-collapse mean-menu" id="navbarSupportedContent">
