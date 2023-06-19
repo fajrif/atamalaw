@@ -22,7 +22,11 @@
 			<%= render "admins/shared/sidebar" if admin_signed_in? %>
 			<div class="page-content-wrapper">
 				<div class="page-content <%= 'ml-0' unless admin_signed_in? %>">
-					<%= flash_message %>
+					<div class="row">
+						<div class="<%= admin_signed_in? ? 'col-md-12' : 'col-md-6 offset-md-3' %>">
+							<%= flash_message %>
+						</div>
+					</div>
 					<%= yield %>
 				</div>
 			</div>

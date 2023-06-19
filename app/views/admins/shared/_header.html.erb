@@ -30,6 +30,11 @@
 					<ul class="dropdown-menu dropdown-menu-default">
 						<li class="divider"> </li>
 						<li>
+							<%= link_to change_password_admins_admins_path do %>
+								<i class="icon-pencil"></i> Edit Password
+							<% end %>
+						</li>
+						<li>
 							<%= link_to destroy_admin_session_path, :method => :delete do %>
 								<i class="icon-logout"></i> Log Out
 							<% end %>
