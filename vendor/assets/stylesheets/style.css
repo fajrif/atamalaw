@@ -2283,7 +2283,7 @@ Features Area
 	filter: grayscale(1);
 }
 .features-area a.service-img > img {
-	filter: grayscale(1) brightness(1.5);
+	filter: grayscale(1);
 }
 
 /*================================
