@@ -7,6 +7,12 @@ Rails.application.routes.draw do
   # => Admin routes
   namespace :admins do
     root :to => 'dashboard#index'
+		resources :admins do
+			collection do
+				get "change_password" => "admins#change_password", :as => :change_password
+				put "update_password" => "admins#update_password", :as => :update_password
+			end
+		end
     resources :attorneys do
 			member do
 				get "edit_photo" => "attorneys#edit_photo", :as => :edit_photo
