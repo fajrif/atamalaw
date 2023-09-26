@@ -255,8 +255,8 @@
     font-size: larger;
 	}
 	.footer-area .copyright-area .logo > img {
-		/*width: 150px;*/
-    margin: 20px 0;
+		width: 250px;
+    margin: 20px 0 10px 0;
 	}
 	.copyright-area span > a {
 		margin-bottom: 5px;
