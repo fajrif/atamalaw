@@ -1271,7 +1271,7 @@ Sidebar Modal
 Main Banner Area
 ===================================*/
 .banner-bg {
-  background-image: url(banner.png);
+  background-image: url(atama-banner-min.png);
   background-size: cover;
   background-position: center top;
   background-repeat: no-repeat;
