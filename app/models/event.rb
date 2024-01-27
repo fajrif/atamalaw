@@ -11,6 +11,10 @@ class Event < ApplicationRecord
   validates_presence_of :title
   validates_presence_of :description
 
+	def should_generate_new_friendly_id?
+		self.title_changed?
+	end
+
 	def publish!(state=1)
 		self.published = state
 		self.save
