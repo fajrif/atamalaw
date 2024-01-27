@@ -13,6 +13,7 @@ class EventsController < ApplicationController
   def show
 		@event = Event.where(:slug => params[:id]).try(:first)
 		@news = Event.first(3)
+		@attorneys = Attorney.first(3)
   end
 
 	protected

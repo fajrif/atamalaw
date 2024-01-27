@@ -2,21 +2,19 @@
 		<div class="container">
 				<div class="row">
 					<div class="col-md-6 section-title text-center text-md-start">
-						<h2>More Insights</h2>
+						<h2>Have any Question please contact</h2>
 					</div>
 				</div>
 				<div class="row pt-20 mb-20">
-					<% @news.each do |event| %>
-						<div class="col-lg-4 col-md-6 col-sm-6 col-12">
-								<div class="pricing-item">
-									<%= image_tag(event.image_url(:thumb)) unless event.image_url.nil? %>
-								</div>
-								<div class="pricing-link">
-									<span><%= event.created_at.strftime("%d.%m.%Y") %></span>
-									<h3><%= link_to event.title, get_insight_path(event) %></h3>
-									<p><%= truncate_paragraph(event.headline, 80) %></p>
-									<a class="underline" href="<%= get_insight_path(event) %>">Read More</a>
-								</div>
+					<% @attorneys.each do |a| %>
+						<div class="col-lg-4 col-md-6 col-6 mb-40">
+							<%= link_to get_team_path(a) do %>
+								<%= image_tag(a.image_url(:thumb)) %>
+							<% end %>
+							<div class="pricing-link">
+								<%= link_to a.name, get_team_path(a), class: "underline mb-2" %><br/>
+								<span><%= a.title %></span>
+							</div>
 						</div>
 					<% end %>
 				</div>

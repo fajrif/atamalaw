@@ -44,6 +44,10 @@ class ImageUploader < CarrierWave::Uploader::Base
     process resize_to_fill: [575,355]
   end
 
+	version :large do
+    resize_to_limit(800, 800)
+  end
+
   # Override the filename of the uploaded files:
   # Avoid using model.id or version_name here, see uploader/store.rb for details.
   # def filename

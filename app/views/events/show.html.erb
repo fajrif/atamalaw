@@ -1,30 +1,31 @@
 <div class="blog-details-area pt-150 pb-70">
 	<div class="container">
 			<div class="row">
-					<div class="col-lg-12">
+					<div class="col-lg-8">
 							<div class="blog-details-content">
-									<h2 class="title text-green"><%= @event.title %></h2>
-									<ul class="tag-list">
-											<li><span><%= @event.created_at.strftime("%d.%m.%Y") %></span></li>
-											<li><%= link_to "corporate", "#" %></li>
-											<li><%= link_to "japan", "#" %></li>
-									</ul>
-									<div class="row align-items-center">
-										<div class="col-md-6 col-12">
-											<div class="blog-preview-img">
-												<%= image_tag(@event.image_url) %>
-											</div>
-										</div>
-										<div class="col-md-6 col-12">
-											<p>
-												<%= @event.headline %>
-											</p>
+								<h2 class="title text-green"><%= @event.title %></h2>
+								<ul class="tag-list">
+									<li><span><%= @event.created_at.strftime("%d.%m.%Y") %></span></li>
+								</ul>
+								<div class="row align-items-center">
+									<div class="col-12">
+										<div class="blog-preview-img">
+											<%= image_tag(@event.image_url(:large)) %>
 										</div>
 									</div>
-									<div class="blog-article-content">
-											<%= raw @event.description %>
-									</div>
+								</div>
+								<div class="blog-article-content">
+									<%= raw @event.description %>
+								</div>
 							</div>
+					</div>
+					<div class="col-lg-4">
+						<h3 class="mb-3">More Insights</h3>
+						<ul class="more-articles">
+							<% @news.each do |event| %>
+								<li><%= link_to event.title, get_insight_path(event) %></li>
+							<% end %>
+						</ul>
 					</div>
 			</div>
 	</div>
