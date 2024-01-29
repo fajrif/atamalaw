@@ -2,7 +2,7 @@
 	<div class="container">
 		<div class="row">
 			<div class="col-md-6 section-title text-center text-md-start">
-				<h2>ATAMA LAW INSIGHTS</h2>
+				<h2>ATAMA LAW PUBLICATIONS</h2>
 			</div>
 			<div class="col-md-6 section-title text-center text-md-end">
 				<h3 class="text-green">Client Update</h3>
@@ -12,15 +12,15 @@
 			<% @events.each do |event| %>
 				<div class="col-lg-4 col-md-6 col-sm-6 col-12 mb-4">
 					<div class="pricing-item">
-						<a href="<%= get_insight_path(event) %>">
+						<a href="<%= get_publication_path(event) %>">
 							<%= image_tag(event.image_url(:thumb)) unless event.image_url.nil? %>
 						</a>
 					</div>
 					<div class="pricing-link">
 						<span><%= event.try(:published_date).try(:strftime,"%d.%m.%Y") %></span>
-						<h3><%= link_to event.title, get_insight_path(event) %></h3>
+						<h3><%= link_to event.title, get_publication_path(event) %></h3>
 						<p><%= truncate_paragraph(event.headline, 80) %></p>
-						<a class="underline" href="<%= get_insight_path(event) %>">Read More</a>
+						<a class="underline" href="<%= get_publication_path(event) %>">Read More</a>
 					</div>
 				</div>
 			<% end %>
