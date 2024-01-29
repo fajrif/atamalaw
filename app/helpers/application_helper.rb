@@ -68,6 +68,23 @@ module ApplicationHelper
 		end
   end
 
+	def truncate_string(content, max)
+    if content.length > max
+        truncated = ""
+        collector = ""
+        content = content.split(" ")
+        content.each do |word|
+            word = word + " "
+            collector << word
+            truncated << word if collector.length < max
+        end
+        truncated = truncated.strip.chomp(",").concat("...")
+    else
+        truncated = content
+    end
+    return truncated
+	end
+
   def is_manage_data_page?
 		controller.controller_name == "attorneys" ||
 		controller.controller_name == "industries" ||

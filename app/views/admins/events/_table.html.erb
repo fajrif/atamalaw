@@ -7,6 +7,7 @@
       <th>Image</th>
       <th>Title</th>
       <th>Headline</th>
+      <th>Published Date</th>
       <th></th>
     </tr>
   </thead>
@@ -17,6 +18,7 @@
 				<td><%= image_tag event.image_url(:thumb), style: "width:100px;" if event.image %></td>
 				<td><%= link_to event.title, admins_event_path(event) %></td>
 				<td><%= truncate_paragraph(event.headline, 150) %></td>
+				<td><%= event.try(:published_date).try(:strftime,"%d.%m.%Y") %></td>
         <td class="actions">
 					<%= link_to admins_event_path(event), "data-toggle" => "tooltip", :title => "Edit" do %>
 						<i class="fa fa-pencil"></i>

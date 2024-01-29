@@ -31,6 +31,18 @@
 			</div>
 		</div>
 		<div class="form-group row">
+			<label class="control-label col-md-3">Categories (Services)</label>
+			<div class="col-md-5">
+				<%= @event.services.map(&:name) %>
+			</div>
+		</div>
+		<div class="form-group row">
+			<label class="control-label col-md-3">Published Date</label>
+			<div class="col-md-5">
+				<%= @event.try(:published_date).try(:strftime,"%d.%m.%Y") %>
+			</div>
+		</div>
+		<div class="form-group row">
 			<label class="control-label col-md-3">Created At</label>
 			<div class="col-md-5">
 				<%= @event.created_at %>

@@ -11,6 +11,9 @@ class Service < ApplicationRecord
 	has_many :specialities
 	has_many :attorneys, through: :specialities
 
+	has_many :categories
+	has_many :events, through: :categories
+
   # Validations
   validates_presence_of :name
   validates_presence_of :headline

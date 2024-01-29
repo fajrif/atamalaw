@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema.define(version: 2023_03_29_034744) do
+ActiveRecord::Schema.define(version: 2024_01_29_062906) do
 
   create_table "active_storage_attachments", force: :cascade do |t|
     t.string "name", null: false
@@ -88,6 +88,13 @@ ActiveRecord::Schema.define(version: 2023_03_29_034744) do
     t.string "image", default: "", null: false
   end
 
+  create_table "categories", force: :cascade do |t|
+    t.integer "event_id"
+    t.integer "service_id"
+    t.index ["event_id"], name: "index_categories_on_event_id"
+    t.index ["service_id"], name: "index_categories_on_service_id"
+  end
+
   create_table "ckeditor_assets", force: :cascade do |t|
     t.string "data_file_name", null: false
     t.string "data_content_type"
@@ -129,6 +136,7 @@ ActiveRecord::Schema.define(version: 2023_03_29_034744) do
     t.datetime "updated_at", null: false
     t.string "slug"
     t.string "headline"
+    t.date "published_date"
     t.index ["published"], name: "index_events_on_published"
     t.index ["slug"], name: "index_events_on_slug", unique: true
     t.index ["title"], name: "index_events_on_title", unique: true

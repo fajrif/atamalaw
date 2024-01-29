@@ -1,13 +1,13 @@
-<div class="news-area pb-70">
+<div class="news-area pb-70" style="padding-top:40px;">
 		<div class="container">
 				<div class="row">
-					<div class="col-md-6 section-title text-center text-md-start">
+					<div class="col-md-12 section-title text-center text-md-start ps-0">
 						<h2>Have any Question please contact</h2>
 					</div>
 				</div>
 				<div class="row pt-20 mb-20">
 					<% @attorneys.each do |a| %>
-						<div class="col-lg-4 col-md-6 col-6 mb-40">
+						<div class="col-lg-4 col-md-6 col-6 mb-40 ps-0">
 							<%= link_to get_team_path(a) do %>
 								<%= image_tag(a.image_url(:thumb)) %>
 							<% end %>

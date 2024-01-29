@@ -50,6 +50,6 @@ class Admins::EventsController < Admins::BaseController
   private
 
   def params_event
-    params.require(:event).permit(:image, :title, :headline, :description, :published)
+    params.require(:event).permit(:image, :title, :headline, :description, :published, :published_date, :service_ids => [])
   end
 end

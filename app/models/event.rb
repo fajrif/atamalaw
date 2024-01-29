@@ -5,14 +5,23 @@ class Event < ApplicationRecord
 
 	mount_uploader :image, ImageUploader
 
-	default_scope { order(created_at: :desc) }
+	default_scope { order(published_date: :desc) }
 
   # Validations
-  validates_presence_of :title
+	validates_presence_of :title, :published_date
   validates_presence_of :description
+
+	before_validation :check_published_date
+
+	has_many :categories
+	has_many :services, through: :categories
 
 	def should_generate_new_friendly_id?
 		self.title_changed?
+	end
+
+	def check_published_date
+		self.published_date = Date.today if self.published_date.blank?
 	end
 
 	def publish!(state=1)

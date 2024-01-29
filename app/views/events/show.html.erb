@@ -1,33 +1,49 @@
 <div class="blog-details-area pt-150 pb-70">
 	<div class="container">
-			<div class="row">
-					<div class="col-lg-8">
-							<div class="blog-details-content">
-								<h2 class="title text-green"><%= @event.title %></h2>
-								<ul class="tag-list">
-									<li><span><%= @event.created_at.strftime("%d.%m.%Y") %></span></li>
-								</ul>
-								<div class="row align-items-center">
-									<div class="col-12">
-										<div class="blog-preview-img">
-											<%= image_tag(@event.image_url(:large)) %>
-										</div>
-									</div>
-								</div>
-								<div class="blog-article-content">
-									<%= raw @event.description %>
-								</div>
+		<div class="row">
+			<div class="col-lg-8">
+				<div class="blog-details-content">
+					<h2 class="title text-green"><%= @event.title %></h2>
+					<ul class="tag-list">
+						<li><span><%= @event.try(:published_date).try(:strftime,"%d.%m.%Y") %></span></li>
+						<% @event.services.each do |s| %>
+							<li><%= link_to s.name, get_main_service_path(s) %></li>
+						<% end %>
+					</ul>
+					<div class="row align-items-center">
+						<div class="col-12">
+							<div class="blog-preview-img">
+								<%= image_tag(@event.image_url(:large)) %>
 							</div>
+						</div>
 					</div>
-					<div class="col-lg-4">
-						<h3 class="mb-3">More Insights</h3>
-						<ul class="more-articles">
-							<% @news.each do |event| %>
-								<li><%= link_to event.title, get_insight_path(event) %></li>
-							<% end %>
-						</ul>
+					<div class="blog-article-content">
+						<%= raw @event.description %>
 					</div>
+				</div>
+				<%= render "other_news" %>
 			</div>
+			<div class="col-lg-4">
+				<div class="blog-more-insights pb-70">
+					<h3 class="mb-3">More Insights</h3>
+					<ul class="more-articles">
+						<% @news.each do |event| %>
+							<li>
+								<%= link_to event.title, get_insight_path(event) %><br/>
+								<span style="font-size:smaller;"><%= event.try(:published_date).try(:strftime,"%d.%m.%Y") %></span>
+							</li>
+						<% end %>
+					</ul>
+				</div>
+				<div class="blog-more-insights">
+					<h3 class="mb-3">Services</h3>
+					<ul class="more-articles">
+						<% @services.each do |s| %>
+							<li><%= link_to s.name, get_main_service_path(s) %></li>
+						<% end %>
+					</ul>
+				</div>
+			</div>
+		</div>
 	</div>
 </div>
-<%= render "other_news" %>

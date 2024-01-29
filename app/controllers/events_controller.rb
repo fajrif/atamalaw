@@ -12,8 +12,15 @@ class EventsController < ApplicationController
 
   def show
 		@event = Event.where(:slug => params[:id]).try(:first)
-		@news = Event.first(3)
-		@attorneys = Attorney.first(3)
+		@news = Event.where.not(id: @event.id).limit(3)
+		@attorneys = []
+		@event.services.each do |s|
+			@attorneys << s.attorneys
+		end
+		@attorneys.flatten!
+		@attorneys.uniq!
+		@attorneys = @attorneys.first(3)
+		@services = Service.all
   end
 
 	protected

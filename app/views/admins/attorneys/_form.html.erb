@@ -29,12 +29,12 @@
 									 as: :check_boxes,
 									 label_method: :name,
 									 value_method: :id,
-									 label: 'Practise Areas' %>
-		<%= f.association :industries,
+									 label: "Practice Area (Main)" %>
+		<%= f.association :industries, label: "Other Services",
 									 as: :check_boxes,
 									 label_method: :name,
 									 value_method: :id,
-									 label: 'Industry Speciality' %>
+									 label: "Practice Area (Other)" %>
 		<div class="form-actions">
 			<div class="row">
 				<div class="offset-md-3 col-md-9">

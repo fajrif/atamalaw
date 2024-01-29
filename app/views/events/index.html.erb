@@ -1,34 +1,34 @@
 <div class="news-area pt-150 pb-70">
-		<div class="container">
-				<div class="row">
-					<div class="col-md-6 section-title text-center text-md-start">
-						<h2>ATAMA LAW INSIGHTS</h2>
-					</div>
-					<div class="col-md-6 section-title text-center text-md-end">
-						<h3 class="text-green">Client Update</h3>
-					</div>
-				</div>
-				<div class="row pt-20 mb-20">
-					<% @events.each do |event| %>
-						<div class="col-lg-4 col-md-6 col-sm-6 col-12 mb-4">
-								<div class="pricing-item">
-									<a href="<%= get_insight_path(event) %>">
-										<%= image_tag(event.image_url(:thumb)) unless event.image_url.nil? %>
-									</a>
-								</div>
-								<div class="pricing-link">
-									<span><%= event.created_at.strftime("%d.%m.%Y") %></span>
-									<h3><%= link_to event.title, get_insight_path(event) %></h3>
-									<p><%= truncate_paragraph(event.headline, 80) %></p>
-									<a class="underline" href="<%= get_insight_path(event) %>">Read More</a>
-								</div>
-						</div>
-					<% end %>
-				</div>
-				<div class="row">
-					<div class="col-lg-12 text-center">
-						<%= paginate @events, theme: "golan" %>
-					</div>
-				</div>
+	<div class="container">
+		<div class="row">
+			<div class="col-md-6 section-title text-center text-md-start">
+				<h2>ATAMA LAW INSIGHTS</h2>
+			</div>
+			<div class="col-md-6 section-title text-center text-md-end">
+				<h3 class="text-green">Client Update</h3>
+			</div>
 		</div>
+		<div class="row pt-20 mb-20">
+			<% @events.each do |event| %>
+				<div class="col-lg-4 col-md-6 col-sm-6 col-12 mb-4">
+					<div class="pricing-item">
+						<a href="<%= get_insight_path(event) %>">
+							<%= image_tag(event.image_url(:thumb)) unless event.image_url.nil? %>
+						</a>
+					</div>
+					<div class="pricing-link">
+						<span><%= event.try(:published_date).try(:strftime,"%d.%m.%Y") %></span>
+						<h3><%= link_to event.title, get_insight_path(event) %></h3>
+						<p><%= truncate_paragraph(event.headline, 80) %></p>
+						<a class="underline" href="<%= get_insight_path(event) %>">Read More</a>
+					</div>
+				</div>
+			<% end %>
+		</div>
+		<div class="row">
+			<div class="col-lg-12 text-center">
+				<%= paginate @events, theme: "golan" %>
+			</div>
+		</div>
+	</div>
 </div>

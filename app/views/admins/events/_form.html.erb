@@ -13,6 +13,12 @@
 		<textarea id="event_description" name="event[description]" class="col-md-12">
 			<%= @event.description %>
 		</textarea>
+		<%= f.input :published_date %>
+		<%= f.association :services,
+									 as: :check_boxes,
+									 label_method: :name,
+									 value_method: :id,
+									 label: "Category (Services)" %>
 		<div class="form-actions">
 			<div class="row">
 				<div class="offset-md-3 col-md-9">
