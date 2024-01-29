@@ -30,7 +30,7 @@ Rails.application.routes.draw do
 	match 'team', to: 'attorneys#index', via: :get
 	match 'team/:id', to: 'attorneys#show', via: :get, as: :get_team
 
-	match 'publications', to: 'events#index', via: :publications
+	match 'publications', to: 'events#index', via: :get
 	match 'publications/:id', to: 'events#show', via: :get, as: :get_publication
 
 	match 'main-services', to: 'services#index', via: :get
