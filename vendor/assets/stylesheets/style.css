@@ -3048,8 +3048,10 @@ Classes Area
   vertical-align: middle;
   border-bottom: 1px solid #dee2e6 !important;
   font-weight: bold;
-  padding: 20px;
-  background-color: var(--titleColor);
+  padding: 10px 20px;
+	background-color: var(--lightGreenColor);
+	text-transform: uppercase;
+	font-size: 14px;
   color: var(--whiteColor);
 }
 
@@ -3065,6 +3067,16 @@ Classes Area
   padding: 15px;
   text-align: center;
 }
+
+.class-table.start-text table tbody td {
+  vertical-align: initial;
+  text-align: start;
+}
+
+.class-table table tbody td ol {
+	padding-left: 1rem;
+}
+
 
 /*================================
 Team Area
@@ -4839,7 +4851,6 @@ Blog Area
 
 .blog-details-content ul, .blog-details-content ol {
   margin-bottom: 30px;
-	list-style: none;
 }
 
 .blog-details-content ul li, .blog-details-content ol li {
@@ -5384,6 +5395,45 @@ ul.more-articles li {
   background-color: var(--greenColor);
   color: var(--whiteColor);
 }
+
+.stages1-field-items {
+	counter-reset: section;
+}
+
+.side-bar-widget-tag.stages1 li {
+	position: relative;
+}
+
+.side-bar-widget-tag.stages1 a {
+	font-weight: 800 !important;
+	text-transform: uppercase !important;
+	margin-right: 40px !important;
+	margin-bottom: 40px !important;
+	padding: 10px 50px !important;
+	color: var(--blackColor) !important;
+	border: 2px solid var(--blackColor) !important;
+	background-color: #569735;
+}
+
+.side-bar-widget-tag.stages1 li:hover a {
+	color: var(--whiteColor) !important;
+}
+
+.side-bar-widget-tag.stages1 li::before {
+	counter-increment: section;
+	content: counter(section, decimal);
+	font-size: 1em;
+	font-weight: 900;
+	color: var(--blackColor);
+	position: absolute;
+	border: 2px solid var(--blackColor);
+	background-color: var(--whiteColor);
+	border-radius: 50%;
+	padding: 5px 15px;
+	top: -30px;
+	left: -20px;
+}
+
 
 .author-profile {
   background-color: #F5F5F5;

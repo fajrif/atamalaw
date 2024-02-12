@@ -14,11 +14,11 @@
 			<%= @event.description %>
 		</textarea>
 		<%= f.input :published_date %>
-		<%= f.association :services,
+		<%= f.association :attorneys,
 									 as: :check_boxes,
 									 label_method: :name,
 									 value_method: :id,
-									 label: "Category (Services)" %>
+									 label: "Contact (Inquiries)" %>
 		<div class="form-actions">
 			<div class="row">
 				<div class="offset-md-3 col-md-9">

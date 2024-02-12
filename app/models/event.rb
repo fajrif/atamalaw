@@ -16,6 +16,9 @@ class Event < ApplicationRecord
 	has_many :categories
 	has_many :services, through: :categories
 
+	has_many :inquiries
+	has_many :attorneys, through: :inquiries
+
 	def should_generate_new_friendly_id?
 		self.title_changed?
 	end

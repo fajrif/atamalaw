@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema.define(version: 2024_01_29_062906) do
+ActiveRecord::Schema.define(version: 2024_02_12_082746) do
 
   create_table "active_storage_attachments", force: :cascade do |t|
     t.string "name", null: false
@@ -186,6 +186,13 @@ ActiveRecord::Schema.define(version: 2024_01_29_062906) do
     t.string "caption"
     t.index ["name"], name: "index_industries_on_name", unique: true
     t.index ["slug"], name: "index_industries_on_slug", unique: true
+  end
+
+  create_table "inquiries", force: :cascade do |t|
+    t.integer "event_id"
+    t.integer "attorney_id"
+    t.index ["attorney_id"], name: "index_inquiries_on_attorney_id"
+    t.index ["event_id"], name: "index_inquiries_on_event_id"
   end
 
   create_table "services", force: :cascade do |t|

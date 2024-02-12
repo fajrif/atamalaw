@@ -13,6 +13,9 @@ class Attorney < ApplicationRecord
 	has_many :coverages
 	has_many :industries, through: :coverages
 
+	has_many :inquiries
+	has_many :events, through: :inquiries
+
   # Validations
   validates_presence_of :name
   validates_presence_of :email
