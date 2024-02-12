@@ -5407,9 +5407,9 @@ ul.more-articles li {
 .side-bar-widget-tag.stages1 a {
 	font-weight: 800 !important;
 	text-transform: uppercase !important;
-	margin-right: 40px !important;
-	margin-bottom: 40px !important;
-	padding: 10px 50px !important;
+	margin-right: 20px !important;
+	margin-bottom: 20px !important;
+	padding: 10px 30px !important;
 	color: var(--blackColor) !important;
 	border: 2px solid var(--blackColor) !important;
 	background-color: #569735;
