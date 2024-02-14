@@ -3114,13 +3114,14 @@ Classes Area
 }
 
 .list-imported-goods {
-	margin-top: 1rem;
-	padding-left: 0;
+	list-style-type: none !important;
+	margin-top: 1rem !important;
+	padding-left: 0 !important;
 }
 .list-imported-goods li {
-	display: flex;
+	display: flex !important;
 	align-items: center;
-	margin-bottom: 20px;
+	margin-bottom: 20px !important;
 }
 .list-imported-goods li > img {
 	width: 80px;
@@ -5069,9 +5070,9 @@ ul.more-articles li {
   font-size: 14px;
 }
 
-.blog-details-content .blog-article-content ul li:hover {
-  color: var(--greenColor);
-}
+/*.blog-details-content .blog-article-content ul li:hover {*/
+  /*color: var(--greenColor);*/
+/*}*/
 
 .blog-details-content .blog-comments-area {
   padding: 50px;
