@@ -3077,6 +3077,57 @@ Classes Area
 	padding-left: 1rem;
 }
 
+.circle-green {
+	background-color: #385723;
+	color: #fff;
+	padding: 5px 10px;
+	font-weight: 600;
+	border-radius: 50%;
+	margin-right: 10px;
+}
+
+.title-green {
+	color: #385723;
+	font-weight: 800;
+	margin-bottom: 30px;
+}
+
+.title-bg-green {
+	background-color: #385723;
+	color: #fff;
+	border-radius: 5px;
+	padding: 5px 20px;
+	margin: 20px 0;
+}
+
+.bg-article-grey {
+	background-color: #e8e8e8;
+	border-radius: 10px;
+}
+
+.img-box {
+	background-color: var(--whiteColor);
+	border: 2px solid #385723;
+	padding: 40px 30px;
+	margin-bottom: 20px;
+	border-radius: 50px;
+}
+
+.list-imported-goods {
+	margin-top: 1rem;
+	padding-left: 0;
+}
+.list-imported-goods li {
+	display: flex;
+	align-items: center;
+	margin-bottom: 20px;
+}
+.list-imported-goods li > img {
+	width: 80px;
+	margin-right: 20px;
+}
+
+
 
 /*================================
 Team Area

@@ -6,9 +6,6 @@
 					<h2 class="title text-green"><%= @event.title %></h2>
 					<ul class="tag-list">
 						<li><span><%= @event.try(:published_date).try(:strftime,"%d.%m.%Y") %></span></li>
-						<% @event.services.each do |s| %>
-							<li><%= link_to s.name, "#" %></li>
-						<% end %>
 					</ul>
 					<div class="row align-items-center">
 						<div class="col-12">
