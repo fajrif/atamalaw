@@ -8,11 +8,10 @@
 			</div>
 		</div>
 		<%= f.input :image, as: :file %>
+		<%= f.input :file, as: :file %>
 		<%= f.input :title %>
 		<%= f.input :headline %>
-		<textarea id="event_description" name="event[description]" class="col-md-12">
-			<%= @event.description %>
-		</textarea>
+		<%= f.input :description, as: :text, input_html: { rows: "20" } %>
 		<%= f.input :published_date %>
 		<%= f.association :attorneys,
 									 as: :check_boxes,
@@ -35,8 +34,13 @@
 <% end %>
 
 <%= content_for :tail do %>
-	<script src="https://cdn.ckeditor.com/4.14.0/standard-all/ckeditor.js"></script>
-	<script>
-		CKEDITOR.replace('event_description');
-	</script>
+	<style>
+		.form-group.date {
+			display: inline-flex;
+		}
+		select.form-control:not([size]):not([multiple]) {
+			width: auto;
+			margin: 0 10px;
+		}
+	</style>
 <% end %>

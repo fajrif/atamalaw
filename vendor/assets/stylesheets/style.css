@@ -4997,6 +4997,10 @@ ul.more-articles li {
 	margin-bottom: 10px;
 }
 
+ul.more-articles a {
+	font-weight: 500;
+}
+
 /*.blog-details-content .tag-list li a:hover i {*/
   /*color: var(--titleColor);*/
 /*}*/
@@ -5420,10 +5424,10 @@ ul.more-articles li {
 }
 
 .side-bar-widget .download-btn {
-  padding: 12px 26px;
+  padding: 10px 26px;
   color: var(--greenColor);
   border: 1px solid var(--greenColor);
-  width: 100%;
+	font-size: 15px;
   outline: none;
   margin-bottom: 10px;
   -webkit-transition: var(--transition);

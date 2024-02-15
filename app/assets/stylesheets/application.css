@@ -75,6 +75,10 @@
 	.side-bar-widget {
 		padding: 20px;
 	}
+	.side-bar-widget.download-area {
+		padding-right: 0 !important;
+		padding-left: 0 !important;
+	}
 	.side-bar-categories {
 		white-space: nowrap;
     overflow-x: auto;

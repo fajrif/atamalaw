@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema.define(version: 2024_02_12_082746) do
+ActiveRecord::Schema.define(version: 2024_02_15_060549) do
 
   create_table "active_storage_attachments", force: :cascade do |t|
     t.string "name", null: false
@@ -137,6 +137,7 @@ ActiveRecord::Schema.define(version: 2024_02_12_082746) do
     t.string "slug"
     t.string "headline"
     t.date "published_date"
+    t.string "file"
     t.index ["published"], name: "index_events_on_published"
     t.index ["slug"], name: "index_events_on_slug", unique: true
     t.index ["title"], name: "index_events_on_title", unique: true

@@ -13,6 +13,13 @@
 								<%= image_tag(@event.image_url(:large)) %>
 							</div>
 						</div>
+						<% if @event.file_url %>
+							<div class="col-8 col-md-4">
+								<div class="side-bar-widget download-area pt-0 ps-0 pe-0">
+									<a class="download-btn active" href="<%= @event.file_url %>" target="_blank"><i class="flaticon-download-1"></i> Download Publication</a>
+								</div>
+							</div>
+						<% end %>
 					</div>
 					<div class="blog-article-content">
 						<%= raw @event.description %>

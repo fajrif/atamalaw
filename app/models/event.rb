@@ -4,6 +4,7 @@ class Event < ApplicationRecord
   friendly_id :title, use: :slugged
 
 	mount_uploader :image, ImageUploader
+	mount_uploader :file, FileUploader
 
 	default_scope { order(published_date: :desc) }
 
