@@ -22,11 +22,11 @@
 			</div>
 			<div class="col-lg-4">
 				<div class="blog-more-insights pb-70">
-					<h3 class="mb-3">More Insights</h3>
+					<h3 class="mb-3">More Publications</h3>
 					<ul class="more-articles">
 						<% @news.each do |event| %>
 							<li>
-								<%= link_to event.title, get_publication_path(event) %><br/>
+								<%= link_to event.title, get_publication_path(event), :style => "font-weight:500;" %><br/>
 								<span style="font-size:smaller;"><%= event.try(:published_date).try(:strftime,"%d.%m.%Y") %></span>
 							</li>
 						<% end %>
