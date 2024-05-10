@@ -7513,7 +7513,7 @@ Go Top Area
 Preloader CSS
 ====================================*/
 .preloader {
-  background-color: var(--greenColor);
+  background-color: #fff;
   width: 100%;
   height: 100%;
   position: fixed;
@@ -7557,8 +7557,8 @@ Preloader CSS
   width: 120px;
   height: 120px;
   border-radius: 50%;
-  -webkit-box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.1);
-          box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.1);
+  -webkit-box-shadow: inset 0 0 0 1px rgba(18, 106, 72, 0.1);
+          box-shadow: inset 0 0 0 1px rgba(18, 106, 72, 0.1);
   margin-left: -60px;
   margin-top: -60px;
 }
@@ -7583,8 +7583,8 @@ Preloader CSS
   width: 120px;
   height: 120px;
   border-radius: 50%;
-  -webkit-box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.5);
-          box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.5);
+  -webkit-box-shadow: inset 0 0 0 1px rgba(18, 106, 72, 0.5);
+          box-shadow: inset 0 0 0 1px rgba(18, 106, 72, 0.5);
 }
 
 .preloader #particles-background,

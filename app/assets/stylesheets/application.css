@@ -103,7 +103,9 @@
 	.navbar-area .mobile-responsive-nav .logo a > img {
 		content: url('logo2.png') !important;
 		width: 80%;
-    margin-top: 8px;
+	}
+	.mobile-responsive-nav .mean-container .mean-bar {
+		margin-top: 8px;
 	}
 	.navbar-area {
 			position: absolute;
