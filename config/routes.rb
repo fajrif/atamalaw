@@ -40,7 +40,7 @@ Rails.application.routes.draw do
 	match 'other-services/:id', to: 'industries#show', via: :get, as: :get_other_service
 
 	match 'about', to: 'home#about', via: :get
-	match 'partners', to: 'home#partners', via: :get
+	#match 'partners', to: 'home#partners', via: :get
 	#match 'terms', to: 'home#terms', via: :get, as: :terms
 	#match 'privacy', to: 'home#privacy', via: :get, as: :privacy
   root :to => "home#index"
