@@ -6,14 +6,14 @@
 #
 #   configatron.file.storage = :s3
 
-configatron.site_title = "Atama Law"
-configatron.site_description = "Atama Law is a leading full-service law firm in Indonesia, working with leading international and regional clients across industries."
-configatron.site_name = "Atama Law"
-configatron.site_name_mobile = "Atama Law"
-configatron.image_url = "https://i.ibb.co/r21gZ4m/logo-gradient.png"
-configatron.support_name = "Atama Law (Support Team)"
+configatron.site_title = "Atama"
+configatron.site_description = "Atama is a leading full-service law firm in Indonesia, working with leading international and regional clients across industries."
+configatron.site_name = "Atama"
+configatron.site_name_mobile = "Atama"
+configatron.image_url = "https://i.imghippo.com/files/fsoiZ1715318729.png"
+configatron.support_name = "Atama (Support Team)"
 configatron.support_email = "support@atamalaw.com"
-configatron.company_name = "Atama Law"
+configatron.company_name = "Atama"
 configatron.company_info_email = "weareatama@atamalaw.com"
 configatron.company_admin_email = "weareatama@atamalaw.com"
 configatron.company_phone = "+6221 1234 5678"
