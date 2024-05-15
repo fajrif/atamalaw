@@ -23,8 +23,6 @@
 	<meta property="twitter:description" content="<%= @meta_desc.nil? ? configatron.site_description : truncate_paragraph(@meta_desc,160) %>">
 	<meta property="twitter:image" content="<%= configatron.image_url %>">
 
-	<!-- Favicon icon -->
-	<link rel="icon" href="<%= image_path 'favicon.png' %>">
 	<!-- Fonts -->
 	<link rel='stylesheet' href="<%= asset_path 'font-awesome.min.css' %>" type='text/css' media='all' />
 	<link rel="preconnect" href="https://fonts.googleapis.com">
@@ -32,7 +30,7 @@
 	<link href="https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700;900&family=Noto+Serif:wght@400;700&display=swap" rel="stylesheet">
 	<!-- Main style -->
 	<%= stylesheet_link_tag :application %>
-	<%= favicon_link_tag asset_path("favicon.png") %>
+	<%= favicon_link_tag asset_path("favicon.ico") %>
 	<%= csrf_meta_tag %>
 	<%= csp_meta_tag %>
 </head>
