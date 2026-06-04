@@ -13,7 +13,7 @@
 				<div class="col-lg-4 col-md-6 col-sm-6 col-12 mb-4">
 					<div class="pricing-item">
 						<a href="<%= get_publication_path(event) %>">
-							<%= image_tag(event.image_url(:thumb)) unless event.image_url.nil? %>
+							<%= image_tag(event.image_url) unless event.image_url.nil? %>
 						</a>
 					</div>
 					<div class="pricing-link">
